@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-01T05:57:42.694Z",
+  "updatedAt": "2026-12-01T23:56:30.220Z",
   "sections": {
     "border": {
       "title": "Паромы и границы",
@@ -63,7 +63,7 @@
     "ferry": {
       "id": "ferry",
       "url": "https://www.porom.org/schedule",
-      "checkedAt": "2026-11-01T05:57:42.693Z",
+      "checkedAt": "2026-12-01T23:56:30.218Z",
       "ok": true
     }
   }
