@@ -2,7 +2,7 @@
   "source": "Frank Exchange",
   "sourceChannel": "@frankexange",
   "sourceUrl": "https://t.me/frankexange",
-  "date": "03.12.2026",
+  "date": "04.12.2026",
   "usd": {
     "buy": 45,
     "sell": 45.6
@@ -11,5 +11,5 @@
     "buy": 48.8,
     "sell": 49.6
   },
-  "fetchedAt": "2026-12-03T10:07:43.112Z"
+  "fetchedAt": "2026-12-04T07:07:41.237Z"
 }
