@@ -9,6 +9,10 @@
 <title>Справочник Измаил</title>
 <script>
 (function(){
+  if (new URLSearchParams(window.location.search).get('tgWebAppStartParam') === 'administration') {
+    window.location.replace('./administration/');
+    return;
+  }
   window.location.replace('./main-v2/' + window.location.search + window.location.hash);
 })();
 </script>

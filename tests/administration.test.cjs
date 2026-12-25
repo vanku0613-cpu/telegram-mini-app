@@ -1,0 +1,56 @@
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+
+const source = name => fs.readFileSync(require.resolve('../' + name), 'utf8');
+const script = name => source(name).match(/<script>([\s\S]*?)<\/script>/)[1];
+
+test('Only the administration launch opens the contact card', () => {
+  function destination(search, hash) {
+    let result;
+    const location = {search, hash, replace(url) { result = url; }};
+    vm.runInNewContext(script('index.html'), {window:{location}, URLSearchParams});
+    return result;
+  }
+  assert.equal(destination('?tgWebAppStartParam=administration', '#tgWebAppData=test'), './administration/');
+  for (const search of ['', '?other=administration', '?tgWebAppStartParam=other']) {
+    assert.equal(destination(search, '#data'), './main-v2/' + search + '#data');
+  }
+});
+
+test('The two public handles open the expected Telegram conversations without sending a message', () => {
+  const name = 'administration/index.html';
+  const links = [...source(name).matchAll(/<a href="https:\/\/t.me(\/\w+)"/g)].map(m => m[1]);
+  assert.deepEqual(links, ['/Izmail_Reklama', '/vanku13']);
+  const events = [], clicks = [];
+  const window = {TelegramWebviewProxy:{postEvent(type, data){events.push([type, JSON.parse(data)]);}}};
+  window.parent = window;
+  const document = {querySelectorAll(){return links.map(pathname => ({
+    pathname, addEventListener(type, fn){assert.equal(type, 'click'); clicks.push(fn);}
+  }));}};
+  vm.runInNewContext(script(name), {window, document, URL});
+  let intercepted = 0;
+  const click = {button:0, preventDefault(){intercepted++;}};
+  clicks.forEach(fn => fn(click));
+  assert.deepEqual(events, [['web_app_ready',''], ...links.map(path_full => ['web_app_open_tg_link',{path_full}])]);
+  delete window.TelegramWebviewProxy;
+  clicks.forEach(fn => fn(click));
+  assert.equal(intercepted, 2);
+});
+
+test('An online contact launch bypasses the old home redirect in the service worker', async () => {
+  const scope = 'https://example.test/app/';
+  const handlers = {};
+  const ctx = {
+    URL, Request, Response, AbortController, setTimeout, clearTimeout,
+    self:{location:new URL(scope), registration:{scope}, addEventListener(key, fn){handlers[key]=fn;}},
+    caches:{open:async () => ({match:async ()=>new Response('stale'), put:async ()=>{}})},
+    fetch:async ()=>new Response('new'),
+  };
+  vm.runInNewContext(source('sw.js'),ctx);
+  let result;
+  handlers.fetch({request:{mode:'navigate', method:'GET', url:scope+'?tgWebAppStartParam=administration'},
+    respondWith(p){result=p;}, waitUntil(){}});
+  assert.equal(await (await result).text(),'new');
+});

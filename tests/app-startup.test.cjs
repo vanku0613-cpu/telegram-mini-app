@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const html=fs.readFileSync(require.resolve('../main-v2/index.html'),'utf8');
 test('Home uses the original dependency order and starts loading visible artwork from HTML',()=>{
  const scripts=[...html.matchAll(/<script\b([^>]*)src="([^"]+)"([^>]*)><\/script>/g)].map(m=>({url:m[2],defer:/\bdefer\b/.test(m[1]+m[3])}));
- assert.deepEqual(scripts.filter(s=>!s.defer).map(s=>s.url),['./stage-lock.js?v=1','./settings.js?v=20261008-5','../weather-profile.js?v=2','../weather-source.js?v=2','./main.js?v=20','../welcome.js?v=2','../directory-search.js?v=33']);
+ assert.deepEqual(scripts.filter(s=>!s.defer).map(s=>s.url),['./stage-lock.js?v=1','./settings.js?v=20261008-5','../weather-profile.js?v=2','../weather-source.js?v=2','./main.js?v=21','../welcome.js?v=2','../directory-search.js?v=33']);
  assert.ok(html.indexOf('id="app"')<html.indexOf('src="./main.js'));
  assert.match(html,/<img[^>]*id="bgMain"[^>]*src="\.\.\/assets\/izmail-home-summer-day\.webp"[^>]*fetchpriority="high"/);
  assert.match(html,/<img[^>]*id="bgBlur"[^>]*src="\.\.\/assets\/izmail-home-summer-day\.webp"/);

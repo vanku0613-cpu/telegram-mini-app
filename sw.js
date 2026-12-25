@@ -180,6 +180,12 @@ self.addEventListener("fetch", event => {
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
+    // The cached home page may predate the group's contact shortcut.
+    if (url.searchParams.get("tgWebAppStartParam") === "administration" &&
+        url.pathname === new URL(self.registration.scope).pathname) {
+      event.respondWith(networkFirst(request));
+      return;
+    }
     event.respondWith(homeNavigation(request, event));
     return;
   }
