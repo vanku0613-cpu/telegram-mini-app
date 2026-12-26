@@ -9,7 +9,12 @@
 <title>Справочник Измаил</title>
 <script>
 (function(){
-  if (new URLSearchParams(window.location.search).get('tgWebAppStartParam') === 'administration') {
+  const start = new URLSearchParams(window.location.search).get('tgWebAppStartParam');
+  if (start === 'vets') {
+    window.location.replace('./health-care/#category/20125');
+    return;
+  }
+  if (start === 'administration') {
     window.location.replace('./administration/');
     return;
   }

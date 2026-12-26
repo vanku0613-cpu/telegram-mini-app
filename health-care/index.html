@@ -9,4 +9,17 @@
 <section id="cityNavigation" hidden></section><div class="favorites-shortcut"><span id="favoriteStatus" role="status" aria-live="polite"></span></div><p id="resultStatus" class="result-status" aria-live="polite"></p><div id="content"><p class="empty">Загружаем справочник…</p></div>
 <nav id="bottomNav" class="back-row bottom-nav" aria-label="Навигация снизу"></nav><footer><span class="footer-brand">Справочник Измаил</span><span>С заботой о людях нашего города</span></footer>
 <noscript>Для поиска и открытия категорий включите JavaScript.</noscript>
-</main></body></html>
+</main>
+<script>
+// Direct launches skip the home page that normally tells Telegram to reveal the app.
+if (location.hash === '#category/20125') {
+  try {
+    const event = {eventType:'web_app_ready', eventData:''};
+    if (window.Telegram?.WebApp?.ready) window.Telegram.WebApp.ready();
+    else if (window.TelegramWebviewProxy?.postEvent) window.TelegramWebviewProxy.postEvent(event.eventType, JSON.stringify(event.eventData));
+    else if (window.external?.notify) window.external.notify(JSON.stringify(event));
+    else if (window.parent !== window) window.parent.postMessage(JSON.stringify(event), 'https://web.telegram.org');
+  } catch (_) { /* The directory also works outside Telegram. */ }
+}
+</script>
+</body></html>

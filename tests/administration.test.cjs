@@ -6,7 +6,7 @@ const vm = require('node:vm');
 const source = name => fs.readFileSync(require.resolve('../' + name), 'utf8');
 const script = name => source(name).match(/<script>([\s\S]*?)<\/script>/)[1];
 
-test('Only the administration launch opens the contact card', () => {
+test('Only known Telegram launches open the contact card or veterinary directory', () => {
   function destination(search, hash) {
     let result;
     const location = {search, hash, replace(url) { result = url; }};
@@ -14,6 +14,7 @@ test('Only the administration launch opens the contact card', () => {
     return result;
   }
   assert.equal(destination('?tgWebAppStartParam=administration', '#tgWebAppData=test'), './administration/');
+  assert.equal(destination('?tgWebAppStartParam=vets', '#tgWebAppData=test'), './health-care/#category/20125');
   for (const search of ['', '?other=administration', '?tgWebAppStartParam=other']) {
     assert.equal(destination(search, '#data'), './main-v2/' + search + '#data');
   }
@@ -39,7 +40,7 @@ test('The two public handles open the expected Telegram conversations without se
   assert.equal(intercepted, 2);
 });
 
-test('An online contact launch bypasses the old home redirect in the service worker', async () => {
+test('Online direct launches bypass the old home redirect in the service worker', async () => {
   const scope = 'https://example.test/app/';
   const handlers = {};
   const ctx = {
@@ -49,8 +50,19 @@ test('An online contact launch bypasses the old home redirect in the service wor
     fetch:async ()=>new Response('new'),
   };
   vm.runInNewContext(source('sw.js'),ctx);
-  let result;
-  handlers.fetch({request:{mode:'navigate', method:'GET', url:scope+'?tgWebAppStartParam=administration'},
-    respondWith(p){result=p;}, waitUntil(){}});
-  assert.equal(await (await result).text(),'new');
+  for (const start of ['administration','vets']) {
+    let result;
+    handlers.fetch({request:{mode:'navigate', method:'GET', url:scope+'?tgWebAppStartParam='+start},
+      respondWith(p){result=p;}, waitUntil(){}});
+    assert.equal(await (await result).text(),'new');
+  }
+});
+
+test('The veterinary launch signals Telegram without going through the home page', () => {
+  const events = [];
+  const window = {TelegramWebviewProxy:{postEvent:(name,data)=>events.push([name,JSON.parse(data)])}};
+  for (const hash of ['', '#category/20125']) {
+    vm.runInNewContext(script('health-care/index.html'), {location:{hash}, window});
+  }
+  assert.deepEqual(events, [['web_app_ready','']]);
 });

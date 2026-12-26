@@ -1,7 +1,7 @@
 /* Application-wide resilience cache for the static GitHub Pages build. */
 const CACHE_PREFIX = "izmail-directory-";
-const STATIC_CACHE = CACHE_PREFIX + "static-v57" + "-moldova-transfer-20261226";
-const RUNTIME_CACHE = CACHE_PREFIX + "runtime-v57" + "-moldova-transfer-20261226";
+const STATIC_CACHE = CACHE_PREFIX + "static-v58" + "-vet-link-20261226";
+const RUNTIME_CACHE = CACHE_PREFIX + "runtime-v58" + "-vet-link-20261226";
 const OFFLINE_HOME = "./main-v2/index.html";
 
 /* Store every user-facing document under its own folder URL. Serving the
@@ -180,8 +180,9 @@ self.addEventListener("fetch", event => {
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
-    // The cached home page may predate the group's contact shortcut.
-    if (url.searchParams.get("tgWebAppStartParam") === "administration" &&
+    // Fetch the current launch router for Telegram's direct links.
+    const start = url.searchParams.get("tgWebAppStartParam");
+    if ((start === "administration" || start === "vets") &&
         url.pathname === new URL(self.registration.scope).pathname) {
       event.respondWith(networkFirst(request));
       return;
