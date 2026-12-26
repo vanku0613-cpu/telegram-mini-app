@@ -60,9 +60,18 @@ test('Online direct launches bypass the old home redirect in the service worker'
 
 test('The veterinary launch signals Telegram without going through the home page', () => {
   const events = [];
-  const window = {TelegramWebviewProxy:{postEvent:(name,data)=>events.push([name,JSON.parse(data)])}};
-  for (const hash of ['', '#category/20125']) {
-    vm.runInNewContext(script('health-care/index.html'), {location:{hash}, window});
+  const classes = new Set();
+  const document = {body:{classList:{add:c=>classes.add(c),remove:c=>classes.delete(c)}}};
+  const handlers = {};
+  const window = {
+    addEventListener:(name,callback)=>handlers[name]=callback,
+    TelegramWebviewProxy:{postEvent:(name,data)=>events.push([name,JSON.parse(data)])}
+  };
+  for (const hash of ['', '#city/Измаил/category/20125', '#category/20125']) {
+    vm.runInNewContext(script('health-care/index.html'), {location:{hash}, window, document});
+    assert.equal(classes.has('vet-launch'), hash === '#category/20125');
   }
+  handlers.hashchange();
+  assert.equal(classes.has('vet-launch'), false);
   assert.deepEqual(events, [['web_app_ready','']]);
 });
