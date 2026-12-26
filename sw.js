@@ -1,7 +1,7 @@
 /* Application-wide resilience cache for the static GitHub Pages build. */
 const CACHE_PREFIX = "izmail-directory-";
-const STATIC_CACHE = CACHE_PREFIX + "static-v60" + "-directory-owner-1";
-const RUNTIME_CACHE = CACHE_PREFIX + "runtime-v60" + "-directory-owner-1";
+const STATIC_CACHE = CACHE_PREFIX + "static-v61" + "-directory-folders-2";
+const RUNTIME_CACHE = CACHE_PREFIX + "runtime-v61" + "-directory-folders-2";
 const OFFLINE_HOME = "./main-v2/index.html";
 
 /* Store every user-facing document under its own folder URL. Serving the
@@ -41,7 +41,7 @@ const APP_SHELL = [
   "./navigation.js?v=8",
   "./directory-search.js?v=34",
   "./directory-model.js?v=1",
-  "./directory-live.js?v=1",
+  "./directory-live.js?v=2",
   "./directory-entry.css?v=1",
   "./directory-search.css?v=3",
   "./weather-source.js?v=2",

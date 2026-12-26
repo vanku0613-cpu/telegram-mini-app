@@ -45,4 +45,20 @@
 #iz-panel .iz-person{justify-content:start;border-top:1px solid var(--line);padding:11px 0;font-size:14px;overflow-wrap:anywhere}
 #iz-panel .iz-initial{display:grid;place-items:center;flex:none;background:#164864;color:#9ee6ff;border-radius:50%;width:40px;height:40px;font-size:18px}
 #iz-panel .iz-online{color:#7ff2bd}
+#iz-panel .iz-folder,#iz-panel .iz-match{-webkit-tap-highlight-color:transparent;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;white-space:normal;overflow-wrap:anywhere}
+#iz-panel .iz-folder{background:#061b30;color:var(--ink);font-size:16px;font-weight:400}
+#iz-panel .iz-glass{flex:none;position:relative;width:15px;height:15px;margin-right:5px;border:2px solid var(--sky);border-radius:50%}
+#iz-panel .iz-glass::after{content:"";position:absolute;top:100%;left:90%;width:7px;height:2px;transform:rotate(45deg);transform-origin:left;background:var(--sky);border-radius:2px}
+#iz-panel .iz-folder:disabled .iz-glass{display:none}
+#iz-panel .iz-picker{position:fixed;inset:var(--offset,0px) 0 auto;margin:10px auto 0;width:min(472px,calc(100vw - 20px));max-width:none;height:auto;max-height:min(590px,calc(var(--visible,100dvh) - 20px));padding:15px;color:var(--ink);background:linear-gradient(162deg,#123655,var(--bg) 47%);border:1px solid #316186;border-radius:19px;box-shadow:0 20px 60px #0006;overflow:hidden}
+#iz-panel .iz-picker[open]{display:flex;flex-direction:column}
+#iz-panel .iz-picker::backdrop{background:#010e20b8;backdrop-filter:blur(5px)}
+#iz-panel .iz-picker h2{margin:0;font-size:18px}
+#iz-panel .iz-picker input{flex:none;outline-color:var(--sky)}
+#iz-panel .iz-count{display:block;padding:10px 2px}
+#iz-panel .iz-matches{min-height:0;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+#iz-panel .iz-match{margin-bottom:6px;background:#102e49;padding:10px 12px;font-weight:400}
+#iz-panel .iz-match small{display:block;margin-top:2px}
+#iz-panel .iz-match:focus-visible,#iz-panel .iz-match[aria-current=true]{border-color:#60ceff;background:#144669}
+@media(min-width:540px) and (min-height:640px){#iz-panel .iz-picker{margin-top:max(10px,calc((var(--visible,100dvh) - 590px)/2))}}
 @media(max-width:550px){#iz-panel{height:100dvh;width:100vw;border-radius:0;padding:max(13px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom))}}

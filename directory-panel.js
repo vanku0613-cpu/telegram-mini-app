@@ -60,14 +60,77 @@ window.IzPanel=async(request,publish)=>{
     el.value=selected;return el;
   }
   function folders(all,selected){
-    const el=make('select');el.setAttribute('aria-label','Категория');
-    if(all)el.add(new Option('Все категории',''));
-    else el.add(new Option('Выберите категорию',''));
-    for(const group of new Set(data.folders.map(f=>f.group))){
-      const opt=make('optgroup');opt.label=group;
-      for(const f of data.folders.filter(f=>f.group===group))opt.append(new Option(f.name,f.id));el.append(opt);
+    const placeholder=all?'Все категории':'Найти категорию';
+    const label=make('span','',category(selected)?.name||placeholder);
+    const el=btn('',openPicker,'iz-folder');
+    el.value=selected;el.setAttribute('aria-haspopup','dialog');
+    el.append(label,make('span','iz-glass'));
+    function openPicker(){
+      const picker=make('dialog','iz-picker'),head=make('div','iz-bar');
+      picker.setAttribute('aria-label','Выбор категории');
+      const dismiss=btn('×',()=>picker.close(),'iz-close');
+      dismiss.setAttribute('aria-label','Закрыть выбор категорий');
+      head.append(make('h2','','Выберите категорию'),dismiss);
+      const input=make('input'),results=make('div','iz-matches'),status=make('small','iz-count');
+      input.type='search';input.autocomplete='off';input.autofocus=true;input.spellcheck=false;
+      input.enterKeyHint='search';input.placeholder='Например, МРТ';input.setAttribute('aria-label','Поиск категории');
+      status.setAttribute('role','status');
+      picker.append(head,input,status,results);dialog.append(picker);
+      const normalize=s=>s.toLocaleLowerCase('ru').replace(/ё/g,'е').replace(/\./g,'').trim();
+      const entries=data.folders.map(f=>({...f,key:normalize(f.name),section:normalize(f.group)}));
+      function select(f){
+        picker.close();
+        if(el.value===f.id)return;
+        el.value=f.id;label.textContent=f.name;
+        el.dispatchEvent(new Event('input',{bubbles:true}));
+        el.dispatchEvent(new Event('change',{bubbles:true}));
+      }
+      function render(){
+        const term=normalize(input.value).replace(/^mrt$/,'мрт');
+        const terms=term.split(/\s+/);
+        const rank=f=>f.key===term?0:f.key.startsWith(term)?1:f.key.includes(term)?2:3;
+        const found=entries.filter(f=>terms.every(t=>f.key.includes(t)||f.section.includes(t)));
+        if(term)found.sort((a,b)=>rank(a)-rank(b));
+        status.textContent=found.length?'Категорий · '+found.length:'Ничего не найдено. Попробуйте другое название.';
+        if(all&&!term)found.unshift({id:'',name:placeholder});
+        const rows=found.map(f=>{
+          const row=btn('',()=>select(f),'iz-match'),text=make('span');
+          text.append(make('b','',f.name));if(f.group)text.append(make('small','',f.group));
+          row.append(text);
+          if(f.id===el.value){row.setAttribute('aria-current','true');row.append(make('span','iz-online','✓'))}
+          return row;
+        });
+        results.replaceChildren(...rows);results.scrollTop=0;
+      }
+      input.oninput=render;
+      picker.onkeydown=e=>{
+        if(e.isComposing)return;
+        if(e.key==='Enter'&&e.target===input){
+          e.preventDefault();
+          if(input.value.trim())results.firstElementChild?.click();
+        }else if((e.key==='ArrowDown'||e.key==='ArrowUp')&&(e.target===input||results.contains(e.target))){
+          e.preventDefault();
+          if(e.key==='ArrowDown')(e.target===input?results.firstElementChild:e.target.nextElementSibling)?.focus();
+          else if(e.target!==input)(e.target.previousElementSibling||input).focus();
+        }
+      };
+      const viewport=window.visualViewport;
+      function fit(){
+        picker.style.setProperty('--visible',Math.round(viewport?.height||window.innerHeight)+'px');
+        picker.style.setProperty('--offset',Math.round(viewport?.offsetTop||0)+'px');
+      }
+      const closePicker=()=>picker.close();
+      viewport?.addEventListener('resize',fit);viewport?.addEventListener('scroll',fit);
+      dialog.addEventListener('close',closePicker,{once:true});
+      picker.onclose=()=>{
+        viewport?.removeEventListener('resize',fit);viewport?.removeEventListener('scroll',fit);
+        dialog.removeEventListener('close',closePicker);
+        picker.remove();
+      };
+      picker.oncancel=e=>{e.preventDefault();e.stopPropagation();picker.close()};
+      render();fit();picker.showModal();input.focus();
     }
-    el.value=selected;return el;
+    return el;
   }
   function list(message=''){
     selectTab('contacts');flash(message);
@@ -109,7 +172,7 @@ window.IzPanel=async(request,publish)=>{
       const wrap=make('label','iz-label');wrap.append(make('span','',label),input);form.append(wrap);return input;
     }
     const folder=field('Категория',folders(false,row?.folder||folderId));
-    folder.required=true;folder.disabled=!!row;
+    folder.disabled=!!row;
     if(row?.links?.length)form.append(make('small','iz-muted','Общая карточка. Изменения затронут также '+row.links.map(f=>category(f).name).join(', ')+'.'));
     const name=field('Название или имя',make('input'));name.required=true;name.maxLength=140;name.value=row?.name||'';name.placeholder='Например, семейный врач';
     let city=field('Город',make('input'));
@@ -144,6 +207,7 @@ window.IzPanel=async(request,publish)=>{
     }
     async function commit(remove){
       if(pending)return;
+      if(!remove&&!folder.value){flash('Выберите категорию для контакта.',true);folder.focus();return}
       const phones=Array.from(numbers.querySelectorAll('input'),el=>el.value.trim());
       if(!remove&&(!name.value.trim()||phones.some(p=>!p))){flash('Заполните название и номера телефонов.',true);return}
       pending=true;flash('Сохраняем…');form.inert=true;close.disabled=true;

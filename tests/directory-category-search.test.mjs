@@ -1,0 +1,71 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+import {fileURLToPath} from 'node:url';
+import catalog from '../services/directory/catalog.mjs';
+const {chromium}=createRequire(import.meta.url)('playwright');
+const file=name=>fileURLToPath(new URL('../'+name,import.meta.url));
+
+test('owner can find an MRI folder, add a phone there and filter by the same folder',async()=>{
+  const browser=await chromium.launch({channel:process.env.BROWSER_CHANNEL||'msedge',headless:true});
+  try {
+    const page=await browser.newPage({viewport:{width:320,height:650},hasTouch:true,isMobile:true});
+    page.setDefaultTimeout(5000);
+    await page.route('**/*',r=>r.abort());
+    await page.setContent('<meta name="viewport" content="width=device-width, initial-scale=1">');
+    await page.addStyleTag({path:file('directory-panel.css')});
+    await page.addScriptTag({path:file('directory-model.js')});
+    await page.addScriptTag({path:file('directory-panel.js')});
+    await page.evaluate(async folders=>{
+      window.saved=[];
+      await window.IzPanel(async(path,body)=>{
+        if(path==='/panel')return {folders,records:[],changes:[],version:0};
+        if(path!=='/save')throw Error('Unexpected request');
+        window.saved.push(body.item);
+        return {changes:[{id:'added-test',item:body.item}],version:1};
+      },()=>{});
+    },catalog.folders);
+    const picker=page.getByRole('dialog',{name:'Выбор категории',exact:true});
+    const search=page.getByRole('searchbox',{name:'Поиск категории'});
+    const choice=picker.locator('.iz-match');
+    const folder=page.locator('.iz-form .iz-folder');
+    await page.locator('.iz-tools .iz-primary').tap();
+    await page.locator('.iz-form input[type=tel]').fill('0500000000');
+    await page.locator('.iz-form input:not([type])').first().fill('Проверка');
+    await folder.tap();
+    assert.equal(await search.evaluate(el=>el===document.activeElement),true);
+    assert.equal(await choice.count(),catalog.folders.length);
+    await search.fill('неттакойкатегории');
+    assert.equal(await choice.count(),0);
+    assert.match(await picker.locator('.iz-count').textContent(),/Ничего не найдено/);
+    await search.fill('мр');
+    assert.equal(await choice.first().locator('b').innerText(),'МРТ');
+    await search.fill('  мРт ');
+    assert.equal(await choice.count(),1);
+    assert.equal(await choice.first().locator('small').innerText(),'Врачи и здоровье');
+    await page.setViewportSize({width:320,height:350});
+    await choice.first().waitFor();
+    const box=await choice.first().boundingBox();
+    assert.ok(box.y>=0&&box.y+box.height<=350&&box.x>=0&&box.x+box.width<=320);
+    if(process.env.IZMAIL_PICKER_PREVIEW)await page.screenshot({path:process.env.IZMAIL_PICKER_PREVIEW});
+    await choice.first().tap();
+    await page.setViewportSize({width:320,height:650});
+    assert.equal(await folder.innerText(),'МРТ');
+    assert.equal(await page.locator('.iz-form select').inputValue(),'Измаил');
+    await folder.tap();await search.fill('Ветер');
+    await picker.getByRole('button',{name:'Закрыть выбор категорий'}).tap();
+    assert.equal(await folder.innerText(),'МРТ');
+    await page.locator('.iz-form [type=submit]').tap();
+    const saved=await page.evaluate(()=>window.saved);
+    assert.equal(saved.length,1);
+    assert.equal(saved[0].folder,'health-care:96248');
+    assert.deepEqual(saved[0].phones,['0500000000']);
+    await page.locator('.iz-tools .iz-folder').tap();
+    await choice.first().tap();
+    assert.equal(await page.locator('.iz-tools .iz-folder').innerText(),'Все категории');
+    await page.locator('.iz-tools .iz-folder').tap();
+    await search.fill('MRT');await search.press('Enter');
+    assert.equal(await page.locator('.iz-tools .iz-folder').innerText(),'МРТ');
+    assert.equal(await page.locator('.iz-row').count(),1);
+  }finally{await browser.close()}
+});

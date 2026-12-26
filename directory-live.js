@@ -55,8 +55,8 @@
      button.disabled=true;
      try{
        if(!window.IzPanel){
-         const css=document.createElement('link');css.rel='stylesheet';css.href='../directory-panel.css?v=1';document.head.append(css);
-         const script=document.createElement('script');script.src='../directory-panel.js?v=1';
+         const css=document.createElement('link');css.rel='stylesheet';css.href='../directory-panel.css?v=2';document.head.append(css);
+         const script=document.createElement('script');script.src='../directory-panel.js?v=2';
          await new Promise((resolve,reject)=>{script.onload=resolve;script.onerror=reject;document.head.append(script)});
        }
        await window.IzPanel(request,publish);
