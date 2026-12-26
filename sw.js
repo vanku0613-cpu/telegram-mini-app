@@ -1,7 +1,7 @@
 /* Application-wide resilience cache for the static GitHub Pages build. */
 const CACHE_PREFIX = "izmail-directory-";
-const STATIC_CACHE = CACHE_PREFIX + "static-v56" + "-masters-gas-contact-20261031";
-const RUNTIME_CACHE = CACHE_PREFIX + "runtime-v56" + "-masters-gas-contact-20261031";
+const STATIC_CACHE = CACHE_PREFIX + "static-v57" + "-moldova-transfer-20261226";
+const RUNTIME_CACHE = CACHE_PREFIX + "runtime-v57" + "-moldova-transfer-20261226";
 const OFFLINE_HOME = "./main-v2/index.html";
 
 /* Store every user-facing document under its own folder URL. Serving the

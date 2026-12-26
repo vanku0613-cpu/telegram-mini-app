@@ -67,8 +67,8 @@ test('individual trips contains only the discussed trip contacts',()=>{
   assert.match(transport,/class="[^"]*tab[^"]*has-children[^"]*"[^>]*data-group="taxi"/);
   assert.equal((taxiMenu.match(/class="trip-folder direct-entry"/g)||[]).length,6);
   assert.equal((taxiMenu.match(/data-trip-folder=/g)||[]).length,5);
-  assert.match(taxiMenu,/data-trip-folder="izmail-transfer"[\s\S]*5 номеров/);
-  assert.match(taxiMenu,/data-trip-folder="izmail-transfer"[\s\S]*Индивидуальные трансферы[\s\S]*По Измаилу · 5 номеров/);
+  assert.match(taxiMenu,/data-trip-folder="moldova"[\s\S]*?Кишинёв и другие города · 3 номера/);
+  assert.match(taxiMenu,/data-trip-folder="izmail-transfer"[\s\S]*Индивидуальные трансферы[\s\S]*По Измаилу и за границу · 6 номеров/);
   assert.doesNotMatch(taxiMenu,/family-move|Переезд семьи/);
   assert.equal((taxiMenu.match(/class="trip-icon"/g)||[]).length,6);
   assert.doesNotMatch(taxiMenu,/data-content="individual"/);
@@ -77,7 +77,7 @@ test('individual trips contains only the discussed trip contacts',()=>{
   const actual=new Set([...panel.matchAll(/href="tel:\+?([^\"]+)"/g)].map(match=>normalize(match[1])));
   const expected=new Set([
     '0974793137','0982643819','0990165202','0684572215','0734572215',
-    '0934282021','0963365739','0680489381','0988412988','0672958217',
+    '0934282021','0963365739','37379332536','0680489381','0988412988','0672958217',
     '0982050354','0630483144','0962077144','0679426982','0638025435'
   ].map(normalize));
   assert.deepEqual([...actual].sort(),[...expected].sort());
@@ -99,6 +99,22 @@ test('individual trips contains only the discussed trip contacts',()=>{
   assert.doesNotMatch(panel,/trip-back|← Вернуться в раздел/);
   assert.match(transport,/backs\[1\]\.hidden=\!\(activeGroup\|\|activeContent\|\|activeTrip\)/);
   assert.doesNotMatch(panel,/Вернуться к поездкам|Назад в раздел/);
+});
+
+test('Moldova transfer is listed in both relevant folders with a single searchable contact',()=>{
+  const html=fs.readFileSync(path.join(root,'transport/index.html'),'utf8');
+  const href='tel:+37379332536';
+  const matches=require('../directory-search-extra.json').records.filter(r=>r.href===href);
+  assert.equal(matches.length,1);
+  assert.deepEqual(matches[0].phones,['37379332536']);
+  for(const folder of ['izmail-transfer','moldova']){
+    const section=html.split('<section class="trip-detail" data-trip-detail="'+folder+'"')[1].split('</section>')[0];
+    const cards=section.match(/<article\b[\s\S]*?<\/article>/g).filter(card=>card.includes(href));
+    assert.equal(cards.length,1);
+    assert.ok(cards[0].includes(matches[0].name));
+    assert.match(cards[0],/Кишинёв, Одесса, Киев и другие города/);
+    assert.match(cards[0],/\+373 79 332 536/);
+  }
 });
 
 test('transport cover follows the selected section and inner controls share neon feedback',()=>{

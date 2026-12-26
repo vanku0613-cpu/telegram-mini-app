@@ -20,7 +20,7 @@
     const name=contactTitle&&contactTitle!=='Контакт услуги'?contactTitle:(label.startsWith('+')?panelTitle+' · '+label:panelTitle+' · '+label);
     const note=clean(contact.querySelector('.contact-note,.contact p,.duty p,.debris p')?.textContent);
     const key=JSON.stringify([name,phone]);
-    return {key,record:{id:'saved-'+encodeURIComponent(key),name,city:'Измаил',category,specialties:category+(note?' · '+note:''),phones:[phone],href:phone.length<=5?'tel:'+phone:'tel:+38'+phone,note,route:'/favorites/'}};
+    return {key,record:{id:'saved-'+encodeURIComponent(key),name,city:'Измаил',category,specialties:category+(note?' · '+note:''),phones:[phone],href:link.getAttribute('href'),note,route:'/favorites/'}};
   }
   function sync(){const values=saved();document.querySelectorAll('[data-favorite]').forEach(button=>{const active=values.has(button.dataset.favorite),text=active?'Убрать из избранного':'Добавить в избранное';button.setAttribute('aria-pressed',String(active));button.textContent=active?'★':'☆';button.setAttribute('aria-label',text+': '+JSON.parse(button.dataset.favorite).join(' '));button.title=text})}
   function attach(link){

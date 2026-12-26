@@ -24,8 +24,9 @@
   function loadExternalFavorites(){if(externalRecords)return Promise.resolve(externalRecords);if(externalPending)return externalPending;externalPending=fetch('../directory-search-extra.json?v=20261008-3',{cache:'no-cache'}).then(response=>{if(!response.ok)throw Error('favorites');return response.json()}).then(json=>{externalRecords=Array.isArray(json.records)?json.records:[];externalPending=null;if(data&&route().favorites)render();return externalRecords}).catch(()=>{externalRecords=[];externalPending=null;return externalRecords});return externalPending}
 
   const norm = value => String(value).toLocaleLowerCase().replace(/[ёє]/g,'е').replace(/[ії]/g,'и').replace(/[’'`]/g,'').replace(/\s+/g,' ').trim();
-  const fmt = p => /^0800\d{6}$/.test(p) ? p.replace(/(0800)(\d{3})(\d{3})/,'$1 $2 $3') : /^04841\d{5}$/.test(p) ? p.replace(/(04841)(\d)(\d{2})(\d{2})/,'$1 $2 $3 $4') : p.length === 10 ? p.replace(/(\d{3})(\d{3})(\d{2})(\d{2})/,'$1 $2 $3 $4') : p;
-  const dial = p => p.length === 10 ? '+38'+p : p;
+  const isMoldovanPhone = p => /^373\d{8}$/.test(p);
+  const fmt = p => isMoldovanPhone(p) ? '+373 '+p.slice(3,5)+' '+p.slice(5,8)+' '+p.slice(8) : /^0800\d{6}$/.test(p) ? p.replace(/(0800)(\d{3})(\d{3})/,'$1 $2 $3') : /^04841\d{5}$/.test(p) ? p.replace(/(04841)(\d)(\d{2})(\d{2})/,'$1 $2 $3 $4') : p.length === 10 ? p.replace(/(\d{3})(\d{3})(\d{2})(\d{2})/,'$1 $2 $3 $4') : p;
+  const dial = p => isMoldovanPhone(p) ? '+'+p : p.length === 10 ? '+38'+p : p;
   const route = () => {
     let parts;try{parts=location.hash.slice(1).split('/').map(decodeURIComponent)}catch{parts=[]}
     const contactId=parts[0]==='contact'?parts[1]:null;
