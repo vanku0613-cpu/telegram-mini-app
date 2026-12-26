@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://izmail-app-presence.van233hre.chatgpt.site https:; frame-src https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://izmail-directory-console.vanku-06-13.workers.dev https://izmail-app-presence.van233hre.chatgpt.site https:; frame-src https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#06182f">
@@ -83,6 +83,8 @@
 <script src="../contact-details.js?v=1" defer></script>
 <link rel="stylesheet" href="../favorites.css?v=4">
 <link rel="stylesheet" href="../brand-watermark.css?v=1">
+<script src="../directory-model.js?v=1"></script>
+<script src="../directory-live.js?v=1"></script>
 </head>
 <body>
 <main class="wrap">
@@ -188,15 +190,17 @@ function render(){const data=section==='masters'?masters:services,hasBack=sectio
  if(section==='services'){
   viewIcon.innerHTML=icon('truck');title.textContent='Услуги';hint.textContent='Выберите категорию';
   if(depth==='categories'){view.innerHTML=`<div class="grid">${services.map((x,i)=>categoryCard({...x,sub:[]},i)).join('')}</div>`;view.querySelectorAll('[data-item]').forEach(b=>b.addEventListener('click',()=>{category=services[Number(b.dataset.item)];depth='phones';render()}));return}
-  category=category||services[0];title.textContent=category.title;viewIcon.innerHTML=icon(category.icon||'truck');hint.textContent='Контакты по выбранной услуге';view.innerHTML=contactList(category.people,category.desc);return
+  category=category||services[0];title.textContent=category.title;viewIcon.innerHTML=icon(category.icon||'truck');hint.textContent='Контакты по выбранной услуге';view.innerHTML=contactList(category.people,category.desc);
+  window.IzDirectory?.bind(view.querySelector('.list'),window.IzModel.service(category.title));return
  }
  if(depth==='categories'){
   viewIcon.innerHTML=icon('wrench');title.textContent='Мастера';hint.textContent='Выберите категорию';view.innerHTML=`<div class="grid">${masters.map((x,i)=>categoryCard(x,i)).join('')}</div>`;view.querySelectorAll('[data-item]').forEach(b=>b.addEventListener('click',()=>{category=masters[Number(b.dataset.item)];depth='subcategories';render()}));return
  }
  if(depth==='subcategories'){
-  viewIcon.innerHTML=icon(category.icon);title.textContent=category.title;hint.textContent='Выберите нужную услугу';view.innerHTML=`<div class="grid">${category.sub.map((x,i)=>categoryCard(x,i,true)).join('')}</div>`;view.querySelectorAll('[data-item]').forEach(b=>b.addEventListener('click',()=>{const sub=category.sub[Number(b.dataset.item)];if(!sub||!sub.people.length)return;category.selected=sub;depth='contacts';render()}));return
+  viewIcon.innerHTML=icon(category.icon);title.textContent=category.title;hint.textContent='Выберите нужную услугу';view.innerHTML=`<div class="grid">${category.sub.map((x,i)=>categoryCard(x,i,true)).join('')}</div>`;view.querySelectorAll('[data-item]').forEach(b=>b.addEventListener('click',()=>{const sub=category.sub[Number(b.dataset.item)];if(!sub)return;category.selected=sub;depth='contacts';render()}));return
  }
  const sub=category.selected;viewIcon.innerHTML=icon(sub.icon);title.textContent=sub.title;hint.textContent=category.title+' · '+sub.people.length+' '+countLabel(sub.people.length,'контакт','контакта','контактов');view.innerHTML=contactList(sub.people,sub.desc);
+ window.IzDirectory?.bind(view.querySelector('.list'),window.IzModel.service(sub.title,category.title));
 }
 function contactList(people,desc){return `<div class="list">${people.map(p=>`<article class="contact"><h3>${p.name||'Контакт услуги'}</h3><p>${p.note||desc||'Уточните детали услуги при звонке.'}</p><div class="phones">${(p.phones||[p.phone]).map(phone=>`<div class="phone-action"><a class="phone" href="tel:+380${phone.slice(1)}"><strong>+380 ${phone.slice(1,3)} ${phone.slice(3,6)} ${phone.slice(6,8)} ${phone.slice(8)}</strong><span>Позвонить</span></a><button type="button" class="favorite-toggle" data-favorite="" aria-pressed="false" aria-label="Добавить в избранное" title="Добавить в избранное">☆</button></div>`).join('')}</div></article>`).join('')}</div>`}
 tabs.forEach(t=>t.addEventListener('click',()=>{section=t.dataset.section;category=null;depth='categories';render()}));backButtons.forEach(button=>button.addEventListener('click',backOneLevel));document.addEventListener('pointerdown',event=>{const button=event.target.closest('.section-tab,.inner-back,.home-back,.category,.subcat,.phone,.favorite-toggle');if(!button)return;button.classList.add('tap-lit');setTimeout(()=>button.classList.remove('tap-lit'),420)},{passive:true});render();

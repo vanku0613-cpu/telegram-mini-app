@@ -19,7 +19,7 @@
     var box = viewer.getBoundingClientRect();
     var scale = box.height / viewer.offsetHeight || 1;
     var shift = (weather.getBoundingClientRect().top - box.bottom - 3) / scale;
-    viewer.style.translate = '0 ' + Math.max(0, shift) + 'px';
+    viewer.style.translate = '0 ' + shift + 'px';
   }
   window.addEventListener('resize', function () { requestAnimationFrame(function () { requestAnimationFrame(placeViewCounter); }); });
   if (window.ResizeObserver) {

@@ -26,7 +26,7 @@
   const norm = value => String(value).toLocaleLowerCase().replace(/[ёє]/g,'е').replace(/[ії]/g,'и').replace(/[’'`]/g,'').replace(/\s+/g,' ').trim();
   const isMoldovanPhone = p => /^373\d{8}$/.test(p);
   const fmt = p => isMoldovanPhone(p) ? '+373 '+p.slice(3,5)+' '+p.slice(5,8)+' '+p.slice(8) : /^0800\d{6}$/.test(p) ? p.replace(/(0800)(\d{3})(\d{3})/,'$1 $2 $3') : /^04841\d{5}$/.test(p) ? p.replace(/(04841)(\d)(\d{2})(\d{2})/,'$1 $2 $3 $4') : p.length === 10 ? p.replace(/(\d{3})(\d{3})(\d{2})(\d{2})/,'$1 $2 $3 $4') : p;
-  const dial = p => isMoldovanPhone(p) ? '+'+p : p.length === 10 ? '+38'+p : p;
+  const dial = p => window.IzModel ? window.IzModel.dial(p) : isMoldovanPhone(p) ? '+'+p : p.length === 10 ? '+38'+p : p;
   const route = () => {
     let parts;try{parts=location.hash.slice(1).split('/').map(decodeURIComponent)}catch{parts=[]}
     const contactId=parts[0]==='contact'?parts[1]:null;
@@ -53,7 +53,7 @@
     ['Кожа и волосы',['96297','96299','96300','96301']],
     ['Внутренние органы',['96304','96305','96306','96307','96309']],
     ['Иммунитет и инфекции',['96310','96311','96312','phthis','trust']],
-    ['Другие специалисты',['96313','96314','96318']],
+    ['Другие специалисты',['96313','96314','96318','odessa-osteopath']],
     ['Ветеринарная помощь',['20125']]
   ];
   const healthCovers={
@@ -130,7 +130,7 @@
       }).join('');
       const pharmacyImage=pharmacy&&r.image?`<div class="pharmacy-card-image"><img src="${escape(r.image)}?v=1" alt="${escape(r.name)}" width="720" height="420" loading="lazy" decoding="async"></div>`:'';
       const pharmacyPhoneRows=pharmacy?r.phones.map(p=>{const visible=fmt(p),note=r.phoneNotes?.[p]||'Телефон аптеки';return `<div class="pharmacy-detail-phone-row"><a class="pharmacy-detail-phone" href="tel:${dial(p)}" aria-label="Позвонить ${escape(r.name)}: ${visible}"><span>${escape(visible)}</span><strong>Позвонить</strong></a>${favoriteButton(r,p)}<small>${escape(note)}</small></div>`}).join(''):'';
-      const pharmacyDetails=pharmacy?`${r.address?`<p class="pharmacy-address"><span aria-hidden="true">⌖</span> ${escape(r.address)}</p>`:''}<details class="pharmacy-details"><summary>Подробнее об аптеке</summary><div><p><strong>Адрес:</strong> ${escape(r.address||'не указан')}</p>${r.hours?`<p><strong>График:</strong> ${escape(r.hours)}</p>`:''}${pharmacyPhoneRows||'<p class="pharmacy-phone-missing">Подтверждённый телефон пока не найден.</p>'}<small class="pharmacy-checked">Информация проверена 08.10.2026</small></div></details>`:'';
+      const pharmacyDetails=pharmacy?`${r.address?`<p class="pharmacy-address"><span aria-hidden="true">⌖</span> ${escape(r.address)}</p>`:''}<details class="pharmacy-details"><summary>Подробнее об аптеке</summary><div><p><strong>Адрес:</strong> ${escape(r.address||'не указан')}</p>${r.hours?`<p><strong>График:</strong> ${escape(r.hours)}</p>`:''}${pharmacyPhoneRows||'<p class="pharmacy-phone-missing">Подтверждённый телефон пока не найден.</p>'}${r.managed?escape(r.note||''):'<small class="pharmacy-checked">Информация проверена 08.10.2026</small>'}</div></details>`:'';
       return `<article class="contact ${pharmacy?'pharmacy-contact':''}" data-record="${r.id}">${pharmacyImage}<div class="contact-top"><span class="location ${r.city==='Измаил'?'':'other-city'}">⌖ ${escape(r.city)}</span></div><p class="specialty">${escape(r.specialties||(c.id==='20125'?'Ветеринары':c.name))}</p><h2>${escape(r.name)}</h2>${pharmacyDetails}${!pharmacy&&r.note?`<details class="contact-description"><summary>Подробнее</summary><p class="description">${escape(r.note)}</p></details>`:''}${phoneLabel?`<p class="phone-label">${escape(phoneLabel)}</p>`:''}${pharmacy?'':phones}${reviewPanel(r)}</article>`;
     }).join('')+'</div>';
   }
@@ -180,7 +180,7 @@
       return;
     }
     let scope=data.records.filter(r=>(!branch||category||categoriesFor(r).some(id=>data.categories.find(c=>c.id===id)?.branch===branch))&&(!category||categoriesFor(r).includes(category.id))&&(!contactId||r.id===contactId)&&(!cityName||isInCity(r,cityName))&&(branch!=='doctors'||cityName||cities().some(city=>isInCity(r,city))));
-    if(favorites){const seen=new Set();scope=[...scope,...(externalRecords||[]),...readLocalFavoriteCatalog()].map(r=>({...r,phones:r.phones.filter(p=>{const k=favoriteKey(r,p);if(!saved.has(k)||seen.has(k))return false;seen.add(k);return true})})).filter(r=>r.phones.length)}
+    if(favorites){const seen=new Set();const rawFavorites=[...(externalRecords||[]),...readLocalFavoriteCatalog()];scope=[...scope,...(window.IzDirectory?window.IzDirectory.extra(rawFavorites):rawFavorites)].map(r=>({...r,phones:r.phones.filter(p=>{const k=favoriteKey(r,p);if(!saved.has(k)||seen.has(k))return false;seen.add(k);return true})})).filter(r=>r.phones.length)}
     if(q){
       const found=scope.filter(r=>matched(r,q));
       $('resultStatus').textContent=(cityName?cityName+' · ':'')+'Найдено: '+found.length;
@@ -201,7 +201,7 @@
       }
       if(branch==='pharmacies'){
         $('resultStatus').textContent='Измаил · '+scope.length+' аптеки';
-        $('content').innerHTML=scope.length?cards(scope.slice().sort((a,b)=>a.name.localeCompare(b.name,'ru')||a.address.localeCompare(b.address,'ru'))):'<div class="empty"><strong>Аптеки пока не найдены</strong>Обновите страницу немного позже.</div>';
+        $('content').innerHTML=scope.length?cards(scope.slice().sort((a,b)=>a.name.localeCompare(b.name,'ru')||(a.address||'').localeCompare(b.address||'','ru'))):'<div class="empty"><strong>Аптеки пока не найдены</strong>Обновите страницу немного позже.</div>';
         return;
       }
       const cats=data.categories.filter(c=>c.branch===branch&&!c.parent&&!['96319','96323'].includes(c.id));
@@ -253,6 +253,12 @@
   window.addEventListener('storage',event=>{if(event.key===savedKey||event.key===null){saved=readSaved();if(data&&route().favorites)render();else syncFavorites()}});
   document.addEventListener('pointerdown',event=>{const el=event.target.closest('a,button');if(el){el.classList.add('tap-lit');setTimeout(()=>el.classList.remove('tap-lit'),680)}},{passive:true});
   window.addEventListener('hashchange',()=>{document.querySelector('.page').style.minHeight='';searchOpen=false;cityListOpen=false;$('search').value='';$('search').blur();render();window.scrollTo(0,0);$('title').focus({preventScroll:true})});
-  try{const responses=await Promise.all([fetch('data.json?v=20261008-4',{cache:'no-cache'}),fetch('pharmacies.json?v=20261008-2',{cache:'no-cache'})]);if(responses.some(response=>!response.ok))throw Error();const [base,pharmacies]=await Promise.all(responses.map(response=>response.json()));data={...base,sources:{...base.sources,...pharmacies.sources},categories:[...base.categories,...pharmacies.categories],records:[...base.records,...pharmacies.records]};render()}
+  try{const responses=await Promise.all([fetch('data.json?v=20261008-4',{cache:'no-cache'}),fetch('pharmacies.json?v=20261008-2',{cache:'no-cache'})]);if(responses.some(response=>!response.ok))throw Error();const [base,pharmacies]=await Promise.all(responses.map(response=>response.json()));data={...base,sources:{...base.sources,...pharmacies.sources},categories:[...base.categories,...pharmacies.categories],records:[...base.records,...pharmacies.records]};
+  const source=data.records;
+  function updates(){
+    data.records=window.IzDirectory?window.IzDirectory.health(source):source;
+    shellKey=undefined;render()
+  }
+  window.addEventListener('iz:corrections',updates);updates()}
   catch{$('content').innerHTML='<p class="empty error">Не удалось загрузить контакты. Проверьте соединение и обновите страницу.</p>'; $('topNav').innerHTML=homeLink;$('bottomNav').innerHTML=homeLink;}
 })();

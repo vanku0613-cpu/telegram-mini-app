@@ -99,8 +99,10 @@ test('food and delivery directory switches sections and keeps contact links uniq
 
     assert.match(fs.readFileSync(path.join(root, 'settings.js'), 'utf8'), /"Продукты питания":\s*"\.\/products-food\/"/);
     assert.match(fs.readFileSync(path.join(root, 'main-v2', 'settings.js'), 'utf8'), /"Продукты питания":\s*"\.\.\/products-food\/"/);
+    // The home menu uses two-line labels on tablets. Check the single-line phone layout here.
+    await page.setViewportSize({width:390,height:844});
     await page.goto(`http://127.0.0.1:${server.address().port}/main-v2/`);
-    await page.waitForFunction(() => document.querySelector('.card[data-title="Продукты питания"]')?.getAttribute('data-nav') === '../products-food/');
+    await page.waitForFunction(() => document.querySelector('.card[data-title="Продукты питания"]')?.getAttribute('data-nav') === 'https://vanku0613-cpu.github.io/telegram-mini-app/products-food/');
     assert.ok(await page.locator('.card-copy strong').evaluateAll(items=>items.every(el=>parseFloat(getComputedStyle(el).fontSize)>=11.5)),'home menu labels use a more readable type size');
     assert.ok(await page.locator('.card-copy strong').evaluateAll(items=>items.every(el=>getComputedStyle(el).whiteSpace==='nowrap')),'home menu labels remain on one line');
     assert.ok(parseFloat(await page.locator('#shelterBtn .shelter-label').evaluate(el=>getComputedStyle(el).fontSize))>=13,'shelter label is enlarged');

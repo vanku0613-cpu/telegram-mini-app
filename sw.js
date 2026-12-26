@@ -1,7 +1,7 @@
 /* Application-wide resilience cache for the static GitHub Pages build. */
 const CACHE_PREFIX = "izmail-directory-";
-const STATIC_CACHE = CACHE_PREFIX + "static-v59" + "-vet-link-20261226";
-const RUNTIME_CACHE = CACHE_PREFIX + "runtime-v59" + "-vet-link-20261226";
+const STATIC_CACHE = CACHE_PREFIX + "static-v60" + "-directory-owner-1";
+const RUNTIME_CACHE = CACHE_PREFIX + "runtime-v60" + "-directory-owner-1";
 const OFFLINE_HOME = "./main-v2/index.html";
 
 /* Store every user-facing document under its own folder URL. Serving the
@@ -31,7 +31,7 @@ const APP_SHELL = [
   OFFLINE_HOME,
   "./main-v2/main.css?v=44",
   "./main-v2/desktop-resize.js?v=2",
-  "./main-v2/main.js?v=21",
+  "./main-v2/main.js?v=22",
   "./welcome.js?v=2",
   "./main-v2/settings.js?v=20261008-5",
   "./main-v2/stage-lock.js?v=1",
@@ -39,7 +39,10 @@ const APP_SHELL = [
   "./home-weather.css?v=6",
   "./brand-watermark.css?v=1",
   "./navigation.js?v=8",
-  "./directory-search.js?v=33",
+  "./directory-search.js?v=34",
+  "./directory-model.js?v=1",
+  "./directory-live.js?v=1",
+  "./directory-entry.css?v=1",
   "./directory-search.css?v=3",
   "./weather-source.js?v=2",
   "./weather-profile.js?v=2",
