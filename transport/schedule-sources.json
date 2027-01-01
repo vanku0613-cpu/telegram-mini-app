@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2027-01-01T02:49:42+00:00",
+  "collectedAt": "2027-01-01T20:54:28+00:00",
   "sources": [
     {
       "url": "https://likebus.ua/route/artsyz/odesa/",
-      "attemptedAt": "2027-01-01T02:49:02+00:00",
+      "attemptedAt": "2027-01-01T20:53:55+00:00",
       "error": "HTTPError",
       "trips": [],
       "lastError": "HTTPError"
@@ -13,7 +13,7 @@
       "checkedAt": "2026-12-25T19:21:24+00:00",
       "trips": [],
       "lastError": "HTTPError",
-      "attemptedAt": "2027-01-01T02:49:02+00:00"
+      "attemptedAt": "2027-01-01T20:53:55+00:00"
     },
     {
       "url": "https://likebus.ua/route/bolhrad/kyiv/",
@@ -47,7 +47,7 @@
         }
       ],
       "lastError": "HTTPError",
-      "attemptedAt": "2027-01-01T02:49:02+00:00"
+      "attemptedAt": "2027-01-01T20:53:55+00:00"
     },
     {
       "url": "https://likebus.ua/route/izmail/odesa/",
@@ -81,14 +81,14 @@
         }
       ],
       "lastError": "HTTPError",
-      "attemptedAt": "2027-01-01T02:49:02+00:00"
+      "attemptedAt": "2027-01-01T20:53:55+00:00"
     },
     {
       "url": "https://likebus.ua/route/kiliya/odesa/",
       "checkedAt": "2026-12-25T19:21:25+00:00",
       "trips": [],
       "lastError": "HTTPError",
-      "attemptedAt": "2027-01-01T02:49:02+00:00"
+      "attemptedAt": "2027-01-01T20:53:55+00:00"
     },
     {
       "url": "https://likebus.ua/route/kyiv/izmail/",
@@ -135,7 +135,7 @@
         }
       ],
       "lastError": "HTTPError",
-      "attemptedAt": "2027-01-01T02:49:02+00:00"
+      "attemptedAt": "2027-01-01T20:53:55+00:00"
     },
     {
       "url": "https://likebus.ua/route/odesa/kyiv/",
@@ -637,661 +637,45 @@
         }
       ],
       "lastError": "HTTPError",
-      "attemptedAt": "2027-01-01T02:49:03+00:00"
+      "attemptedAt": "2027-01-01T20:53:55+00:00"
     },
     {
       "url": "https://likebus.ua/route/reni/izmail/",
       "checkedAt": "2026-12-25T19:21:26+00:00",
       "trips": [],
       "lastError": "HTTPError",
-      "attemptedAt": "2027-01-01T02:49:03+00:00"
+      "attemptedAt": "2027-01-01T20:53:55+00:00"
     },
     {
       "url": "https://likebus.ua/route/tatarbunary/odesa/",
       "checkedAt": "2026-12-25T19:21:27+00:00",
       "trips": [],
       "lastError": "HTTPError",
-      "attemptedAt": "2027-01-01T02:49:03+00:00"
+      "attemptedAt": "2027-01-01T20:53:55+00:00"
     },
     {
       "url": "https://likebus.ua/route/vilkove/odesa/",
-      "attemptedAt": "2027-01-01T02:49:03+00:00",
+      "attemptedAt": "2027-01-01T20:53:55+00:00",
       "error": "HTTPError",
       "trips": [],
       "lastError": "HTTPError"
     },
     {
       "url": "https://odessa-bus.com.ua/",
-      "checkedAt": "2027-01-01T02:49:03+00:00",
+      "checkedAt": "2027-01-01T20:53:55+00:00",
       "trips": []
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=MD0101000000&point_to=UA5122310100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:04+00:00",
+      "attemptedAt": "2027-01-01T20:53:57+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=MD0101000000&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:04+00:00",
+      "checkedAt": "2027-01-01T20:53:57+00:00",
       "trips": [
-        {
-          "departure": "2027-01-01T07:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ГАЛІЗ СВ ТОВ МЕРСЕДЕС-20",
-          "service": "106КШ ОДЕСА ПРИВОЗ - КИШИНІВ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T07:50:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ГАЛІЗ СВ ТОВ МЕРСЕДЕС-18",
-          "service": "101КШ ОДЕСА ПРИВОЗ - КИШИНІВ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T10:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ГАЛІЗ СВ ТОВ МЕРСЕДЕС-20",
-          "service": "2СОР ОДЕСА ПРИВОЗ - СОРОКА",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T12:05:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ГАЛІЗ СВ ТОВ МЕРСЕДЕС-20",
-          "service": "112КШ ОДЕСА ПРИВОЗ - КИШИНІВ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T13:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1355 1230 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T13:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1355 1230 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T13:40:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1403 1340 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T13:40:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1403 1340 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T13:40:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ГАЛІЗ СВ ТОВ МЕРСЕДЕС-20",
-          "service": "134КИШ ОДЕСА ПРИВОЗ - КИШИНІВ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T14:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1403 1340 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T14:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1403 1340 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T14:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИШИНІВ:Автобусна[md]",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ООО \"SARVALTEH AUTO\" n/a",
-          "service": "22062 Херсон (10:00) — Одеса (14:00) — Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T14:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИШИНІВ:Автовокзал[md]",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ООО \"SARVALTEH AUTO\" n/a",
-          "service": "22062 Херсон (10:00) — Одеса (14:00) — Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T14:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (49)",
-          "service": "1309 0630 (4668) Черкаси - Кишинів (Одеса пeресaдка)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T14:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (49)",
-          "service": "1323 0700 (4478) Дніпро - Кишинів (Одеса перeсaдка)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T15:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1358 1500 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T15:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1358 1500 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T15:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1358 1500 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T15:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1358 1500 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T16:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1359 1600 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T16:20:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1359 1600 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T17:40:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1404 1740 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T17:40:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1404 1740 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T18:10:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1404 1740 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T18:10:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1404 1740 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T19:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ГАЛІЗ СВ ТОВ МЕРСЕДЕС-20",
-          "service": "103КШ ОДЕСА ПРИВОЗ - КИШИНІВ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T19:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1360 1900 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T19:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1360 1900 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T20:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ГАЛІЗ СВ ТОВ МЕРСЕДЕС-20",
-          "service": "121КШ ОДЕСА ПРИВОЗ - КИШИНІВ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T20:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1483 2000 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T20:05:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ОРІОН-АВТО ТДВ СЕТРА",
-          "service": "202КШО ОДЕСА ПРИВОЗ - КИШИНІВ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T20:05:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА:Автостанція \"Привоз\"[ua]",
-          "fromAddress": "вулиця Новощипний Ряд; будинок 5",
-          "toStop": "КИШИНІВ:Автовокзал \"Північний\"[m",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ORIONBUS/Оріон-Авто ТДВ SETRA ВЕ 1167 НІ",
-          "service": "953 953 Харків, Автостанція \"Харків-1\" - Кишинів, Автовокзал \"Північ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T20:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1483 2000 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T20:20:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА:Автовокзал \"Центральний\"[u",
-          "fromAddress": "вулиця Колонтаївская; будинок 58",
-          "toStop": "КИШИНІВ:Автовокзал \"Північний\"[m",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ORIONBUS/Оріон-Авто ТДВ SETRA ВЕ 1167 НІ",
-          "service": "953 953 Харків, Автостанція \"Харків-1\" - Кишинів, Автовокзал \"Північ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T22:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1361 2230 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T22:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1361 2230 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T22:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ГАЛІЗ СВ ТОВ МЕРСЕДЕС-20",
-          "service": "110КШ ОДЕСА ПРИВОЗ - КИШИНІВ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T22:50:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1361 2230 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T22:50:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1361 2230 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T23:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "КИШИНІВ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ДАК-ТРАНС-СЕРВІС ТОВ МЕРСЕДЕС-20",
-          "service": "84КШ ОДЕСА ПРИВОЗ - КИШИНІВ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T23:35:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1842 2320 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T05:20:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1348 0520 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T05:25:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1349 0525 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T05:25:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1349 0525 Одеса - Кишинів",
-          "transfer": false
-        },
         {
           "departure": "2027-01-02T05:45:00",
           "arrival": "",
@@ -1302,22 +686,8 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (25)",
+          "carrier": "MOЛДOBA ЕKCПРЕC МЕРСЕДЕС- (25)",
           "service": "1807 1030 (4328) Словянськ - Кишинів (Одеса, Черкаси пeресaдка)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T05:50:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1348 0520 Одеса - Кишинів",
           "transfer": false
         },
         {
@@ -1335,48 +705,6 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-02T06:10:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1349 0525 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T06:10:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1349 0525 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T06:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1350 0615 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-02T06:15:00",
           "arrival": "",
           "from": "Одесса",
@@ -1391,20 +719,6 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-02T06:25:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1350 0615 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-02T07:00:00",
           "arrival": "",
           "from": "Одесса",
@@ -1414,7 +728,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1351 0700 Одеса - Кишинів",
           "transfer": false
         },
@@ -1442,36 +756,8 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1351 0700 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T07:50:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1352 0750 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T07:50:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1352 0750 Одеса - Кишинів",
           "transfer": false
         },
         {
@@ -1503,62 +789,6 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-02T08:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1352 0750 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T08:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1352 0750 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T09:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АС Одеса (Привоз)",
-          "fromAddress": "вул.Новощепной Ряд, 5",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1353 0900 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T09:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1353 0900 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-02T10:00:00",
           "arrival": "",
           "from": "Одесса",
@@ -1568,7 +798,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -1582,7 +812,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -1610,7 +840,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -1624,7 +854,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -1638,7 +868,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -1652,7 +882,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -1666,7 +896,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -1680,7 +910,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -1708,7 +938,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -1722,7 +952,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -1736,7 +966,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -1750,7 +980,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -1764,7 +994,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -1778,7 +1008,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -1806,7 +1036,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -1820,7 +1050,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -1862,7 +1092,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (49)",
+          "carrier": "MOЛДOBA ЕKCПРЕC МЕРСЕДЕС- (49)",
           "service": "1309 0630 (4668) Черкаси - Кишинів (Одеса пeресaдка)",
           "transfer": false
         },
@@ -1876,7 +1106,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (49)",
+          "carrier": "MOЛДOBA ЕKCПРЕC МЕРСЕДЕС- (49)",
           "service": "1323 0700 (4478) Дніпро - Кишинів (Одеса перeсaдка)",
           "transfer": false
         },
@@ -1904,7 +1134,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -1918,7 +1148,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -1932,7 +1162,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -1946,7 +1176,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -1974,7 +1204,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1359 1600 Одеса - Кишинів",
           "transfer": false
         },
@@ -1988,7 +1218,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1359 1600 Одеса - Кишинів",
           "transfer": false
         },
@@ -2016,7 +1246,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -2030,7 +1260,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -2044,7 +1274,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -2058,7 +1288,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -2086,7 +1316,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1360 1900 Одеса - Кишинів",
           "transfer": false
         },
@@ -2100,7 +1330,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1360 1900 Одеса - Кишинів",
           "transfer": false
         },
@@ -2128,7 +1358,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1483 2000 Одеса - Кишинів",
           "transfer": false
         },
@@ -2156,7 +1386,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1483 2000 Одеса - Кишинів",
           "transfer": false
         },
@@ -2170,7 +1400,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -2184,7 +1414,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -2203,20 +1433,6 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-02T22:40:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
-          "service": "1842 2320 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-02T22:50:00",
           "arrival": "",
           "from": "Одесса",
@@ -2226,7 +1442,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -2240,7 +1456,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -2268,64 +1484,8 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1842 2320 Одеса - Кишинів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T05:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: ОДЕСА (АЗС WOG)",
-          "fromAddress": "Нерубайськ, дорога Київ - Одеса, 459км.",
-          "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "889 1500 (101) Суми - Кишинів (Київ пeресaдка)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T05:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: ОДЕСА (АЗС WOG)",
-          "fromAddress": "Нерубайськ, дорога Київ - Одеса, 459км.",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "889 1500 (101) Суми - Кишинів (Київ пeресaдка)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T05:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "889 1500 (101) Суми - Кишинів (Київ пeресaдка)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T05:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Кишинёв",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
-          "toAddress": "",
-          "country": "MD",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "889 1500 (101) Суми - Кишинів (Київ пeресaдка)",
           "transfer": false
         },
         {
@@ -2338,7 +1498,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1348 0520 Одеса - Кишинів",
           "transfer": false
         },
@@ -2352,7 +1512,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1349 0525 Одеса - Кишинів",
           "transfer": false
         },
@@ -2366,7 +1526,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1349 0525 Одеса - Кишинів",
           "transfer": false
         },
@@ -2380,7 +1540,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (25)",
+          "carrier": "MOЛДOBA ЕKCПРЕC МЕРСЕДЕС- (25)",
           "service": "1807 1030 (4328) Словянськ - Кишинів (Одеса, Черкаси пeресaдка)",
           "transfer": false
         },
@@ -2394,7 +1554,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1348 0520 Одеса - Кишинів",
           "transfer": false
         },
@@ -2422,7 +1582,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1349 0525 Одеса - Кишинів",
           "transfer": false
         },
@@ -2436,7 +1596,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1349 0525 Одеса - Кишинів",
           "transfer": false
         },
@@ -2450,7 +1610,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1350 0615 Одеса - Кишинів",
           "transfer": false
         },
@@ -2478,7 +1638,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1350 0615 Одеса - Кишинів",
           "transfer": false
         },
@@ -2492,7 +1652,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1351 0700 Одеса - Кишинів",
           "transfer": false
         },
@@ -2520,7 +1680,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1351 0700 Одеса - Кишинів",
           "transfer": false
         },
@@ -2534,7 +1694,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1352 0750 Одеса - Кишинів",
           "transfer": false
         },
@@ -2548,7 +1708,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1352 0750 Одеса - Кишинів",
           "transfer": false
         },
@@ -2590,7 +1750,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1352 0750 Одеса - Кишинів",
           "transfer": false
         },
@@ -2604,7 +1764,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1352 0750 Одеса - Кишинів",
           "transfer": false
         },
@@ -2618,7 +1778,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1353 0900 Одеса - Кишинів",
           "transfer": false
         },
@@ -2632,7 +1792,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1353 0900 Одеса - Кишинів",
           "transfer": false
         },
@@ -2646,7 +1806,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -2660,7 +1820,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -2688,7 +1848,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -2702,7 +1862,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -2716,7 +1876,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -2730,7 +1890,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -2744,7 +1904,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -2758,7 +1918,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -2786,7 +1946,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -2800,7 +1960,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -2814,7 +1974,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -2828,7 +1988,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -2842,7 +2002,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -2856,7 +2016,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -2884,7 +2044,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -2898,7 +2058,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -2940,7 +2100,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (49)",
+          "carrier": "MOЛДOBA ЕKCПРЕC МЕРСЕДЕС- (49)",
           "service": "1309 0630 (4668) Черкаси - Кишинів (Одеса пeресaдка)",
           "transfer": false
         },
@@ -2954,7 +2114,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (49)",
+          "carrier": "MOЛДOBA ЕKCПРЕC МЕРСЕДЕС- (49)",
           "service": "1323 0700 (4478) Дніпро - Кишинів (Одеса перeсaдка)",
           "transfer": false
         },
@@ -2996,7 +2156,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -3010,7 +2170,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -3024,7 +2184,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -3038,7 +2198,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -3066,7 +2226,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1359 1600 Одеса - Кишинів",
           "transfer": false
         },
@@ -3080,7 +2240,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1359 1600 Одеса - Кишинів",
           "transfer": false
         },
@@ -3108,7 +2268,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -3122,7 +2282,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -3136,7 +2296,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -3150,7 +2310,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -3178,7 +2338,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1360 1900 Одеса - Кишинів",
           "transfer": false
         },
@@ -3192,7 +2352,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1360 1900 Одеса - Кишинів",
           "transfer": false
         },
@@ -3220,7 +2380,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1483 2000 Одеса - Кишинів",
           "transfer": false
         },
@@ -3262,7 +2422,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1483 2000 Одеса - Кишинів",
           "transfer": false
         },
@@ -3290,7 +2450,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -3304,7 +2464,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -3332,7 +2492,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1842 2320 Одеса - Кишинів",
           "transfer": false
         },
@@ -3346,7 +2506,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -3360,7 +2520,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -3388,7 +2548,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1842 2320 Одеса - Кишинів",
           "transfer": false
         },
@@ -3402,7 +2562,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "889 1500 (101) Суми - Кишинів (Київ пeресaдка)",
           "transfer": false
         },
@@ -3416,7 +2576,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "889 1500 (101) Суми - Кишинів (Київ пeресaдка)",
           "transfer": false
         },
@@ -3430,7 +2590,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "889 1500 (101) Суми - Кишинів (Київ пeресaдка)",
           "transfer": false
         },
@@ -3444,7 +2604,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "889 1500 (101) Суми - Кишинів (Київ пeресaдка)",
           "transfer": false
         },
@@ -3458,7 +2618,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1348 0520 Одеса - Кишинів",
           "transfer": false
         },
@@ -3472,7 +2632,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1349 0525 Одеса - Кишинів",
           "transfer": false
         },
@@ -3486,7 +2646,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1349 0525 Одеса - Кишинів",
           "transfer": false
         },
@@ -3500,7 +2660,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (25)",
+          "carrier": "MOЛДOBA ЕKCПРЕC МЕРСЕДЕС- (25)",
           "service": "1807 1030 (4328) Словянськ - Кишинів (Одеса, Черкаси пeресaдка)",
           "transfer": false
         },
@@ -3514,7 +2674,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1348 0520 Одеса - Кишинів",
           "transfer": false
         },
@@ -3542,7 +2702,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1349 0525 Одеса - Кишинів",
           "transfer": false
         },
@@ -3556,7 +2716,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1349 0525 Одеса - Кишинів",
           "transfer": false
         },
@@ -3570,7 +2730,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1350 0615 Одеса - Кишинів",
           "transfer": false
         },
@@ -3598,7 +2758,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1350 0615 Одеса - Кишинів",
           "transfer": false
         },
@@ -3612,7 +2772,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1351 0700 Одеса - Кишинів",
           "transfer": false
         },
@@ -3640,7 +2800,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1351 0700 Одеса - Кишинів",
           "transfer": false
         },
@@ -3654,7 +2814,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1352 0750 Одеса - Кишинів",
           "transfer": false
         },
@@ -3668,7 +2828,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1352 0750 Одеса - Кишинів",
           "transfer": false
         },
@@ -3710,7 +2870,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1352 0750 Одеса - Кишинів",
           "transfer": false
         },
@@ -3724,7 +2884,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1352 0750 Одеса - Кишинів",
           "transfer": false
         },
@@ -3738,7 +2898,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1353 0900 Одеса - Кишинів",
           "transfer": false
         },
@@ -3752,7 +2912,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1353 0900 Одеса - Кишинів",
           "transfer": false
         },
@@ -3766,7 +2926,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -3780,7 +2940,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -3808,7 +2968,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -3822,7 +2982,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1354 1000 Одеса - Кишинів",
           "transfer": false
         },
@@ -3836,7 +2996,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -3850,7 +3010,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -3864,7 +3024,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -3878,7 +3038,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1749 1120 Одеса - Кишинів",
           "transfer": false
         },
@@ -3906,7 +3066,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -3920,7 +3080,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -3934,7 +3094,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -3948,7 +3108,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1355 1230 Одеса - Кишинів",
           "transfer": false
         },
@@ -3962,7 +3122,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -3976,7 +3136,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -4004,7 +3164,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -4018,7 +3178,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1403 1340 Одеса - Кишинів",
           "transfer": false
         },
@@ -4060,7 +3220,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (49)",
+          "carrier": "MOЛДOBA ЕKCПРЕC МЕРСЕДЕС- (49)",
           "service": "1309 0630 (4668) Черкаси - Кишинів (Одеса пeресaдка)",
           "transfer": false
         },
@@ -4074,7 +3234,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "MOЛДOBA ЕKCПРEC МЕРСЕДЕС- (49)",
+          "carrier": "MOЛДOBA ЕKCПРЕC МЕРСЕДЕС- (49)",
           "service": "1323 0700 (4478) Дніпро - Кишинів (Одеса перeсaдка)",
           "transfer": false
         },
@@ -4116,7 +3276,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -4130,7 +3290,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -4144,7 +3304,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -4158,7 +3318,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1358 1500 Одеса - Кишинів",
           "transfer": false
         },
@@ -4186,7 +3346,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1359 1600 Одеса - Кишинів",
           "transfer": false
         },
@@ -4200,7 +3360,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1359 1600 Одеса - Кишинів",
           "transfer": false
         },
@@ -4228,7 +3388,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -4242,7 +3402,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -4256,7 +3416,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ (АЕРОПОРТ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -4270,7 +3430,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1404 1740 Одеса - Кишинів",
           "transfer": false
         },
@@ -4298,7 +3458,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1360 1900 Одеса - Кишинів",
           "transfer": false
         },
@@ -4312,7 +3472,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1360 1900 Одеса - Кишинів",
           "transfer": false
         },
@@ -4340,7 +3500,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1483 2000 Одеса - Кишинів",
           "transfer": false
         },
@@ -4368,7 +3528,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1483 2000 Одеса - Кишинів",
           "transfer": false
         },
@@ -4382,7 +3542,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -4396,7 +3556,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -4424,7 +3584,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1842 2320 Одеса - Кишинів",
           "transfer": false
         },
@@ -4438,7 +3598,7 @@
           "toStop": "КИШИНІВ: КИШИНІВ АЗС ЛУКОЙЛ",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -4452,7 +3612,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1361 2230 Одеса - Кишинів",
           "transfer": false
         },
@@ -4480,7 +3640,7 @@
           "toStop": "КИШИНІВ: АВ КИШИНІВ (ПІВНІЧНИЙ)",
           "toAddress": "",
           "country": "MD",
-          "carrier": "ТОВ. ЮНAС МЕРСЕДЕС- (49)",
+          "carrier": "ТОВ. ЮНAC МЕРСЕДЕС- (49)",
           "service": "1842 2320 Одеса - Кишинів",
           "transfer": false
         }
@@ -4491,82 +3651,12 @@
       "checkedAt": "2026-12-30T20:17:24+00:00",
       "trips": [],
       "lastError": "ValueError",
-      "attemptedAt": "2027-01-01T02:49:04+00:00"
+      "attemptedAt": "2027-01-01T20:53:57+00:00"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5110600000&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:06+00:00",
+      "checkedAt": "2027-01-01T20:53:58+00:00",
       "trips": [
-        {
-          "departure": "2027-01-01T07:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Измаил",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "ІЗМАЇЛ:Автобусна[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Автотранс-Україна ТОВ n/a",
-          "service": "21634 32 Одеса - Ізмаїл (07:30)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T08:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Измаил",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "ІЗМАЇЛ:Автобусна[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Автотранс-Україна ТОВ n/a",
-          "service": "21640 22 Одеса - Ізмаїл (08:30)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T09:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Измаил",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "ІЗМАЇЛ:АЗС[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Укрбастур n/a",
-          "service": "18957 Одеса - Бухарест (09:00)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T10:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Измаил",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "ІЗМАЇЛ:Автобусна[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Автотранс-Україна ТОВ n/a",
-          "service": "21638 24 Одеса - Ізмаїл (10:15)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T21:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Измаил",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "ІЗМАЇЛ:АЗС[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Укрбастур n/a",
-          "service": "18956 Одеса - Бухарест (21:00)",
-          "transfer": false
-        },
         {
           "departure": "2027-01-02T07:30:00",
           "arrival": "",
@@ -4837,57 +3927,15 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5110800000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:06+00:00",
+      "attemptedAt": "2027-01-01T20:53:58+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5120410100&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:07+00:00",
+      "checkedAt": "2027-01-01T20:54:00+00:00",
       "trips": [
-        {
-          "departure": "2027-01-01T17:10:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Арциз",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "АРЦИЗ",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "АЛЕКХ М ТОВ МЕРСЕДЕС-18",
-          "service": "833 ОДЕСА ПРИВОЗ - СЕРПНЕВЕ#",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T18:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Арциз",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "АРЦИЗ",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "АЛЕКХ М ТОВ БАЗ-АО79",
-          "service": "1046 ОДЕСА ПРИВОЗ - МАЛОЯРОСЛАВЕЦЬ1#",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T20:20:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Арциз",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "АРЦИЗ",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ЛОЗА ВА ТОВ МЕРСЕДЕС-23",
-          "service": "1НДР ОДЕСА ПРИВОЗ - НАДРІЧНЕ#",
-          "transfer": false
-        },
         {
           "departure": "2027-01-02T10:10:00",
           "arrival": "",
@@ -5354,21 +4402,21 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5121410100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:08+00:00",
+      "attemptedAt": "2027-01-01T20:54:00+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5122080701&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:08+00:00",
+      "attemptedAt": "2027-01-01T20:54:00+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5122310100&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:09+00:00",
+      "checkedAt": "2027-01-01T20:54:01+00:00",
       "trips": [
         {
           "departure": "2027-01-02T10:15:00",
@@ -5517,75 +4565,19 @@
       "checkedAt": "2026-12-27T18:30:15+00:00",
       "trips": [],
       "lastError": "ValueError",
-      "attemptedAt": "2027-01-01T02:49:09+00:00"
+      "attemptedAt": "2027-01-01T20:54:01+00:00"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5124110100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:09+00:00",
+      "attemptedAt": "2027-01-01T20:54:01+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5124555100&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:11+00:00",
+      "checkedAt": "2027-01-01T20:54:03+00:00",
       "trips": [
-        {
-          "departure": "2027-01-01T10:05:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Сарата",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "САРАТА",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "АВТОТРАНС-УКРАЇНА ТОВ МЕРСЕДЕС-18",
-          "service": "963А ОДЕСА ПРИВОЗ - ДМИТРІВКА(ТАТ)#",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T14:25:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Сарата",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "САРАТА",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "СТАРС ТРАНС ПП МЕРСЕДЕС-18",
-          "service": "715 ОДЕСА ПРИВОЗ - ПРИМОРСЬКЕ(ТАТ) АП#",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T17:10:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Сарата",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "САРАТА",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "АЛЕКХ М ТОВ МЕРСЕДЕС-18",
-          "service": "833 ОДЕСА ПРИВОЗ - СЕРПНЕВЕ#",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T20:20:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Сарата",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "САРАТА",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ЛОЗА ВА ТОВ МЕРСЕДЕС-23",
-          "service": "1НДР ОДЕСА ПРИВОЗ - НАДРІЧНЕ#",
-          "transfer": false
-        },
         {
           "departure": "2027-01-02T10:05:00",
           "arrival": "",
@@ -6346,78 +5338,8 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5125010100&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:11+00:00",
+      "checkedAt": "2027-01-01T20:54:03+00:00",
       "trips": [
-        {
-          "departure": "2027-01-01T07:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Татарбунары",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "ТАТАРБУНАРИ:Автовокзал,[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Автотранс-Україна ТОВ n/a",
-          "service": "21634 32 Одеса - Ізмаїл (07:30)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T08:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Татарбунары",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "ТАТАРБУНАРИ:Автовокзал,[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Автотранс-Україна ТОВ n/a",
-          "service": "21640 22 Одеса - Ізмаїл (08:30)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T10:05:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Татарбунары",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "ТАТАРБУНАРИ",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "АВТОТРАНС-УКРАЇНА ТОВ МЕРСЕДЕС-18",
-          "service": "963А ОДЕСА ПРИВОЗ - ДМИТРІВКА(ТАТ)#",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T10:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Татарбунары",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "ТАТАРБУНАРИ:Автовокзал,[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Автотранс-Україна ТОВ n/a",
-          "service": "21638 24 Одеса - Ізмаїл (10:15)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T14:25:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Татарбунары",
-          "fromStop": "ОДЕСА ПРИВОЗ",
-          "fromAddress": "ул. Новощепной ряд, 5",
-          "toStop": "ТАТАРБУНАРИ",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "СТАРС ТРАНС ПП МЕРСЕДЕС-18",
-          "service": "715 ОДЕСА ПРИВОЗ - ПРИМОРСЬКЕ(ТАТ) АП#",
-          "transfer": false
-        },
         {
           "departure": "2027-01-02T07:30:00",
           "arrival": "",
@@ -6982,7 +5904,7 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA5125084703&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:11+00:00",
+      "checkedAt": "2027-01-01T20:54:03+00:00",
       "trips": [
         {
           "departure": "2027-01-02T10:15:00",
@@ -7240,22 +6162,8 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA6510100000&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:13+00:00",
+      "checkedAt": "2027-01-01T20:54:04+00:00",
       "trips": [
-        {
-          "departure": "2027-01-01T14:20:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Херсон",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "ХЕРСОН:Автовокзал,[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "АС-ТРАНС ЮГ n/a",
-          "service": "20927 Одеса - Херсон (14:20)",
-          "transfer": false
-        },
         {
           "departure": "2027-01-02T08:10:00",
           "arrival": "",
@@ -7414,331 +6322,9 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110100000&point_to=UA8000000000&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:13+00:00",
+      "checkedAt": "2027-01-01T20:54:04+00:00",
       "trips": [
         {
-          "departure": "2027-01-01T08:45:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970007832-3145/7979 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T08:45:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007832-2760/7978 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T08:45:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007832-2760/7978 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T08:45:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970007832-3145/7979 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T12:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007831-2754/7980 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T12:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007831-2754/7980 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T13:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T13:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T13:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T13:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T15:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900004928-2976/7541 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T15:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970004928-2974/7544 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T15:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970004928-2974/7544 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T15:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900004928-2976/7541 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T16:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007824-2587/7981 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T16:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007824-2587/7981 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T22:50:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Корсар-Авто n/a",
-          "service": "22006 Ізмаїл - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T23:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970004929-2975/7540 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T23:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900004929-2977/7951 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T23:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970004929-2975/7540 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T23:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900004929-2977/7951 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T23:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Привокзальна\", вул. Старосінна, 1б",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Автолайн Одеса n/a",
-          "service": "14996 Кілія - Київ (17:30)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T23:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Автолайн Одеса n/a",
-          "service": "14996 Кілія - Київ (17:30)",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-02T07:00:00",
           "arrival": "",
           "from": "Одесса",
@@ -7805,7 +6391,7 @@
           "toAddress": "",
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007832-2760/7978 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "service": "970007832-3145/7979 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -7819,7 +6405,7 @@
           "toAddress": "",
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970007832-3145/7979 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "service": "900007832-2760/7978 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -7879,118 +6465,6 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-02T12:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007831-2754/7980 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T12:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007831-2754/7980 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T13:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИЇВ: КИЇВ (ТЕРЕМКИ)",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T13:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИЇВ: АС КИЇВ (ЖД)",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T13:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИЇВ: АС КИЇВ (ЦЕНТРАЛЬНИЙ)",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T13:45:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: ОДЕСА (АЗС WOG)",
-          "fromAddress": "Нерубайськ, дорога Київ - Одеса, 459км.",
-          "toStop": "КИЇВ: КИЇВ (ТЕРЕМКИ)",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T13:45:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: ОДЕСА (АЗС WOG)",
-          "fromAddress": "Нерубайськ, дорога Київ - Одеса, 459км.",
-          "toStop": "КИЇВ: АС КИЇВ (ЖД)",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T13:45:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: ОДЕСА (АЗС WOG)",
-          "fromAddress": "Нерубайськ, дорога Київ - Одеса, 459км.",
-          "toStop": "КИЇВ: АС КИЇВ (ЦЕНТРАЛЬНИЙ)",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-02T15:00:00",
           "arrival": "",
           "from": "Одесса",
@@ -8002,34 +6476,6 @@
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
           "service": "900004928-2976/7541 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T15:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970004928-2974/7544 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T15:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970004928-2974/7544 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -8075,62 +6521,6 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-02T21:20:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИЇВ: Київ метро Теремки",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1561 2100 (3374) Одеса - Суми",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T21:20:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: АВ ОДЕСА (КОЛОНТАЇВСЬКА)",
-          "fromAddress": "ВУЛ. КОЛОНТАЇВСЬКА, 58",
-          "toStop": "КИЇВ: АС Київ 1",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1561 2100 (3374) Одеса - Суми",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T21:40:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: ОДЕСА АЗС",
-          "fromAddress": "АЗС БРОМ, с. Нерубайське",
-          "toStop": "КИЇВ: Київ метро Теремки",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1561 2100 (3374) Одеса - Суми",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T21:40:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА: ОДЕСА АЗС",
-          "fromAddress": "АЗС БРОМ, с. Нерубайське",
-          "toStop": "КИЇВ: АС Київ 1",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
-          "service": "1561 2100 (3374) Одеса - Суми",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-02T22:20:00",
           "arrival": "",
           "from": "Одесса",
@@ -8140,7 +6530,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -8154,7 +6544,7 @@
           "toStop": "КИЇВ: КИЇВ (ЖИТОМИРСЬКА)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -8168,7 +6558,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -8182,22 +6572,8 @@
           "toStop": "КИЇВ: КИЇВ (ЖИТОМИРСЬКА)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-02T23:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900004929-2977/7951 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -8212,6 +6588,20 @@
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
           "service": "970004929-2975/7540 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "transfer": false
+        },
+        {
+          "departure": "2027-01-02T23:00:00",
+          "arrival": "",
+          "from": "Одесса",
+          "to": "Киев",
+          "fromStop": "Одеса (Старосінна)[UA]",
+          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
+          "toStop": "Київ (метро Теремки)[UA]",
+          "toAddress": "",
+          "country": "UA",
+          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
+          "service": "900004929-2977/7951 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -8425,90 +6815,6 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-03T10:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900004932-2987/7781 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T10:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900004932-2987/7781 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T13:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T13:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T13:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T13:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-03T15:00:00",
           "arrival": "",
           "from": "Одесса",
@@ -8537,34 +6843,6 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-03T16:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (метро Теремки)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007824-2587/7981 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T16:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007824-2587/7981 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-03T21:20:00",
           "arrival": "",
           "from": "Одесса",
@@ -8574,7 +6852,7 @@
           "toStop": "КИЇВ: Київ метро Теремки",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1561 2100 (3374) Одеса - Суми",
           "transfer": false
         },
@@ -8588,7 +6866,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1561 2100 (3374) Одеса - Суми",
           "transfer": false
         },
@@ -8602,7 +6880,7 @@
           "toStop": "КИЇВ: Київ метро Теремки",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1561 2100 (3374) Одеса - Суми",
           "transfer": false
         },
@@ -8616,7 +6894,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1561 2100 (3374) Одеса - Суми",
           "transfer": false
         },
@@ -8644,7 +6922,7 @@
           "toStop": "КИЇВ: КИЇВ (ТЕРЕМКИ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -8658,7 +6936,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЦЕНТРАЛЬНИЙ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -8672,7 +6950,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЖД)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -8686,7 +6964,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -8700,36 +6978,8 @@
           "toStop": "КИЇВ: КИЇВ (ЖИТОМИРСЬКА)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T22:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24383 Білгород-Дністровський - Київ (18:00)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T22:30:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24383 Білгород-Дністровський - Київ (18:00)",
           "transfer": false
         },
         {
@@ -8742,7 +6992,7 @@
           "toStop": "КИЇВ: КИЇВ (ТЕРЕМКИ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -8756,7 +7006,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЦЕНТРАЛЬНИЙ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -8770,7 +7020,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЖД)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -8784,7 +7034,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -8798,7 +7048,7 @@
           "toStop": "КИЇВ: КИЇВ (ЖИТОМИРСЬКА)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -8814,34 +7064,6 @@
           "country": "UA",
           "carrier": "ТОВ ЮНАС n/a",
           "service": "14999 Ізмаїл - Київ (18:00)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T22:50:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24383 Білгород-Дністровський - Київ (18:00)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T22:50:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24383 Білгород-Дністровський - Київ (18:00)",
           "transfer": false
         },
         {
@@ -8953,7 +7175,7 @@
           "toAddress": "",
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970007820-3021/7977 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "service": "900007820-2447/7976 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -8967,7 +7189,7 @@
           "toAddress": "",
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007820-2447/7976 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "service": "970007820-3021/7977 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -9065,7 +7287,7 @@
           "toAddress": "",
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970007832-3145/7979 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "service": "900007832-2760/7978 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -9079,7 +7301,7 @@
           "toAddress": "",
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900007832-2760/7978 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "service": "970007832-3145/7979 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -9139,62 +7361,6 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-04T13:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-04T13:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автостанція[ua]",
-          "fromAddress": "Автостанція \"Старосінна\", пл. Старосінна, 1а-2",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-04T13:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-04T13:15:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "ОДЕСА:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Одеса\", вул. Колонтаївська, 58",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
           "departure": "2027-01-04T13:30:00",
           "arrival": "",
           "from": "Одесса",
@@ -9204,7 +7370,7 @@
           "toStop": "КИЇВ: КИЇВ (ТЕРЕМКИ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
           "transfer": false
         },
@@ -9218,7 +7384,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЖД)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
           "transfer": false
         },
@@ -9232,7 +7398,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЦЕНТРАЛЬНИЙ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
           "transfer": false
         },
@@ -9246,7 +7412,7 @@
           "toStop": "КИЇВ: КИЇВ (ТЕРЕМКИ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
           "transfer": false
         },
@@ -9260,7 +7426,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЖД)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
           "transfer": false
         },
@@ -9274,7 +7440,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЦЕНТРАЛЬНИЙ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1135 0755 (108) Кишинів - Суми (пeресaдка у Києвi)",
           "transfer": false
         },
@@ -9372,7 +7538,7 @@
           "toStop": "КИЇВ: Київ метро Теремки",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1561 2100 (3374) Одеса - Суми",
           "transfer": false
         },
@@ -9386,7 +7552,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1561 2100 (3374) Одеса - Суми",
           "transfer": false
         },
@@ -9400,7 +7566,7 @@
           "toStop": "КИЇВ: Київ метро Теремки",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1561 2100 (3374) Одеса - Суми",
           "transfer": false
         },
@@ -9414,7 +7580,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1561 2100 (3374) Одеса - Суми",
           "transfer": false
         },
@@ -9428,7 +7594,7 @@
           "toStop": "КИЇВ: КИЇВ (ТЕРЕМКИ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -9442,7 +7608,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЦЕНТРАЛЬНИЙ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -9456,7 +7622,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЖД)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -9470,7 +7636,7 @@
           "toStop": "КИЇВ: КИЇВ (ТЕРЕМКИ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -9484,7 +7650,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЦЕНТРАЛЬНИЙ)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -9498,7 +7664,7 @@
           "toStop": "КИЇВ: АС КИЇВ (ЖД)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "883 1540 (102) Кишинів - Суми (Київ пeресaдка)",
           "transfer": false
         },
@@ -9541,7 +7707,7 @@
           "toAddress": "",
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "900004929-2977/7951 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "service": "970004929-2975/7540 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -9555,21 +7721,7 @@
           "toAddress": "",
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970004929-2975/7540 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-04T23:00:00",
-          "arrival": "",
-          "from": "Одесса",
-          "to": "Киев",
-          "fromStop": "Одеса (Старосінна)[UA]",
-          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
-          "toStop": "Київ (Видубичі)[UA]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
-          "service": "970004929-2975/7540 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "service": "900004929-2977/7951 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -9584,6 +7736,20 @@
           "country": "UA",
           "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
           "service": "900004929-2977/7951 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
+          "transfer": false
+        },
+        {
+          "departure": "2027-01-04T23:00:00",
+          "arrival": "",
+          "from": "Одесса",
+          "to": "Киев",
+          "fromStop": "Одеса (Старосінна)[UA]",
+          "fromAddress": "Автостанцiя \"Старосiнна\", пл. Старосiнна, 1А-2, пл. № 4,5",
+          "toStop": "Київ (Видубичі)[UA]",
+          "toAddress": "",
+          "country": "UA",
+          "carrier": "ТОВ \"ААЗ ТРЕЙДІНГ-АВТОЛЮКС\" ECOLINES / АВТОЛЮКС",
+          "service": "970004929-2975/7540 ОДЕСА (СТАРОСІННА)[UA] - КИЇВ (ВИДУБИЧІ)[UA]",
           "transfer": false
         },
         {
@@ -9660,231 +7826,104 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110300000&point_to=UA5110600000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:13+00:00",
+      "attemptedAt": "2027-01-01T20:54:04+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110300000&point_to=UA5120410100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:14+00:00",
+      "attemptedAt": "2027-01-01T20:54:06+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110300000&point_to=UA5121410100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:14+00:00",
+      "attemptedAt": "2027-01-01T20:54:06+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110300000&point_to=UA5122310300&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:15+00:00",
+      "attemptedAt": "2027-01-01T20:54:07+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110300000&point_to=UA5124555100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:15+00:00",
+      "attemptedAt": "2027-01-01T20:54:07+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110300000&point_to=UA6510100000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:16+00:00",
+      "attemptedAt": "2027-01-01T20:54:07+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110300000&point_to=UA8000000000&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:17+00:00",
-      "trips": [
-        {
-          "departure": "2027-01-01T10:00:00",
-          "arrival": "",
-          "from": "Белгород-Днестровский",
-          "to": "Киев",
-          "fromStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Магазин[u",
-          "fromAddress": "Магазин \"Сіті Буд\" (навпроти магазину \"Каштан\", район Тіра)",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-01T10:00:00",
-          "arrival": "",
-          "from": "Белгород-Днестровский",
-          "to": "Киев",
-          "fromStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Магазин[u",
-          "fromAddress": "Магазин \"Сіті Буд\" (навпроти магазину \"Каштан\", район Тіра)",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T10:00:00",
-          "arrival": "",
-          "from": "Белгород-Днестровский",
-          "to": "Киев",
-          "fromStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Магазин[u",
-          "fromAddress": "Магазин \"Сіті Буд\" (навпроти магазину \"Каштан\", район Тіра)",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T10:00:00",
-          "arrival": "",
-          "from": "Белгород-Днестровский",
-          "to": "Киев",
-          "fromStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Магазин[u",
-          "fromAddress": "Магазин \"Сіті Буд\" (навпроти магазину \"Каштан\", район Тіра)",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T19:00:00",
-          "arrival": "",
-          "from": "Белгород-Днестровский",
-          "to": "Киев",
-          "fromStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Залізничн",
-          "fromAddress": "Залізничний вокзал",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24383 Білгород-Дністровський - Київ (18:00)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T19:00:00",
-          "arrival": "",
-          "from": "Белгород-Днестровский",
-          "to": "Киев",
-          "fromStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Залізничн",
-          "fromAddress": "Залізничний вокзал",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24383 Білгород-Дністровський - Київ (18:00)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-04T10:00:00",
-          "arrival": "",
-          "from": "Белгород-Днестровский",
-          "to": "Киев",
-          "fromStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Магазин[u",
-          "fromAddress": "Магазин \"Сіті Буд\" (навпроти магазину \"Каштан\", район Тіра)",
-          "toStop": "КИЇВ:Станція[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-04T10:00:00",
-          "arrival": "",
-          "from": "Белгород-Днестровский",
-          "to": "Киев",
-          "fromStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Магазин[u",
-          "fromAddress": "Магазин \"Сіті Буд\" (навпроти магазину \"Каштан\", район Тіра)",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24389 Білгород-Дністровський - Київ",
-          "transfer": false
-        }
-      ]
+      "checkedAt": "2027-01-01T20:54:08+00:00",
+      "trips": []
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110600000&point_to=UA5110300000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:17+00:00",
+      "attemptedAt": "2027-01-01T20:54:08+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110600000&point_to=UA5120410100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:18+00:00",
+      "attemptedAt": "2027-01-01T20:54:08+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110600000&point_to=UA5121410100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:18+00:00",
+      "attemptedAt": "2027-01-01T20:54:09+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110600000&point_to=UA5122080701&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:19+00:00",
+      "attemptedAt": "2027-01-01T20:54:09+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110600000&point_to=UA5122310100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:19+00:00",
+      "attemptedAt": "2027-01-01T20:54:09+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110600000&point_to=UA5122310300&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:19+00:00",
+      "attemptedAt": "2027-01-01T20:54:10+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110600000&point_to=UA5124110100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:21+00:00",
+      "attemptedAt": "2027-01-01T20:54:10+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110600000&point_to=UA5125010100&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:21+00:00",
+      "checkedAt": "2027-01-01T20:54:10+00:00",
       "trips": [
-        {
-          "departure": "2027-01-01T16:45:00",
-          "arrival": "",
-          "from": "Измаил",
-          "to": "Татарбунары",
-          "fromStop": "ІЗМАЇЛ:Автобусна[ua]",
-          "fromAddress": "Автобусна зупинка, просп. Незалежності, 44",
-          "toStop": "ТАТАРБУНАРИ:Автовокзал,[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Автотранс-Україна ТОВ n/a",
-          "service": "21637 25 Ізмаїл - Одеса (16:45)",
-          "transfer": false
-        },
         {
           "departure": "2027-01-02T13:45:00",
           "arrival": "",
@@ -10127,14 +8166,14 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5110800000&point_to=UA5120410100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:21+00:00",
+      "attemptedAt": "2027-01-01T20:54:11+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5120410100&point_to=UA5110100000&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:22+00:00",
+      "checkedAt": "2027-01-01T20:54:11+00:00",
       "trips": [
         {
           "departure": "2027-01-03T08:40:00",
@@ -10154,70 +8193,70 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5120410100&point_to=UA5110300000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:22+00:00",
+      "attemptedAt": "2027-01-01T20:54:11+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5120410100&point_to=UA5110600000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:23+00:00",
+      "attemptedAt": "2027-01-01T20:54:12+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5120410100&point_to=UA5110800000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:24+00:00",
+      "attemptedAt": "2027-01-01T20:54:12+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5120410100&point_to=UA5125010100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:24+00:00",
+      "attemptedAt": "2027-01-01T20:54:13+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5121410100&point_to=UA5110100000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:24+00:00",
+      "attemptedAt": "2027-01-01T20:54:13+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5121410100&point_to=UA5110300000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:25+00:00",
+      "attemptedAt": "2027-01-01T20:54:14+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5121410100&point_to=UA5110600000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:25+00:00",
+      "attemptedAt": "2027-01-01T20:54:14+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5121410100&point_to=UA5124110100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:25+00:00",
+      "attemptedAt": "2027-01-01T20:54:15+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122080701&point_to=UA5110600000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:26+00:00",
+      "attemptedAt": "2027-01-01T20:54:15+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310100&point_to=MD0101000000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:27+00:00",
+      "attemptedAt": "2027-01-01T20:54:15+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
@@ -10227,18 +8266,18 @@
       "checkedAt": "2026-12-31T20:35:30+00:00",
       "trips": [],
       "lastError": "ValueError",
-      "attemptedAt": "2027-01-01T02:49:27+00:00"
+      "attemptedAt": "2027-01-01T20:54:16+00:00"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310100&point_to=UA5110600000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:28+00:00",
+      "attemptedAt": "2027-01-01T20:54:16+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310100&point_to=UA5122310300&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:28+00:00",
+      "attemptedAt": "2027-01-01T20:54:16+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
@@ -10248,53 +8287,53 @@
       "checkedAt": "2026-12-31T20:35:31+00:00",
       "trips": [],
       "lastError": "ValueError",
-      "attemptedAt": "2027-01-01T02:49:28+00:00"
+      "attemptedAt": "2027-01-01T20:54:17+00:00"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310300&point_to=UA5110100000&date_add=3&fn=round_search&lang=ua",
       "checkedAt": "2026-12-04T21:31:06+00:00",
       "trips": [],
       "lastError": "ValueError",
-      "attemptedAt": "2027-01-01T02:49:29+00:00"
+      "attemptedAt": "2027-01-01T20:54:17+00:00"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310300&point_to=UA5110300000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:29+00:00",
+      "attemptedAt": "2027-01-01T20:54:18+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310300&point_to=UA5110600000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:29+00:00",
+      "attemptedAt": "2027-01-01T20:54:18+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310300&point_to=UA5122310100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:30+00:00",
+      "attemptedAt": "2027-01-01T20:54:19+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310300&point_to=UA5124555100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:30+00:00",
+      "attemptedAt": "2027-01-01T20:54:19+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310300&point_to=UA5125010100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:32+00:00",
+      "attemptedAt": "2027-01-01T20:54:19+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5122310300&point_to=UA5125084703&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:32+00:00",
+      "attemptedAt": "2027-01-01T20:54:20+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
@@ -10304,60 +8343,60 @@
       "checkedAt": "2026-12-04T21:31:09+00:00",
       "trips": [],
       "lastError": "ValueError",
-      "attemptedAt": "2027-01-01T02:49:33+00:00"
+      "attemptedAt": "2027-01-01T20:54:20+00:00"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5124110100&point_to=UA5110100000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:33+00:00",
+      "attemptedAt": "2027-01-01T20:54:20+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5124110100&point_to=UA5110600000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:33+00:00",
+      "attemptedAt": "2027-01-01T20:54:21+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5124110100&point_to=UA5121410100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:34+00:00",
+      "attemptedAt": "2027-01-01T20:54:21+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5124110100&point_to=UA5124555100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:35+00:00",
+      "attemptedAt": "2027-01-01T20:54:21+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5124555100&point_to=UA5110300000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:35+00:00",
+      "attemptedAt": "2027-01-01T20:54:22+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5124555100&point_to=UA5122310300&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:36+00:00",
+      "attemptedAt": "2027-01-01T20:54:22+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5124555100&point_to=UA5124110100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:36+00:00",
+      "attemptedAt": "2027-01-01T20:54:22+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5125010100&point_to=UA5110600000&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:36+00:00",
+      "checkedAt": "2027-01-01T20:54:23+00:00",
       "trips": [
         {
           "departure": "2027-01-04T05:00:00",
@@ -10377,36 +8416,22 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5125010100&point_to=UA5120410100&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:37+00:00",
+      "attemptedAt": "2027-01-01T20:54:23+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5125010100&point_to=UA5122310300&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:37+00:00",
+      "attemptedAt": "2027-01-01T20:54:23+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5125010100&point_to=UA8000000000&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:38+00:00",
+      "checkedAt": "2027-01-01T20:54:24+00:00",
       "trips": [
-        {
-          "departure": "2027-01-01T20:20:00",
-          "arrival": "",
-          "from": "Татарбунары",
-          "to": "Киев",
-          "fromStop": "ТАТАРБУНАРИ:Автовокзал,[ua]",
-          "fromAddress": "Автовокзал, вул. Степова, 2",
-          "toStop": "КИЇВ:Автовокзал[ua]",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "Корсар-Авто n/a",
-          "service": "22006 Ізмаїл - Київ",
-          "transfer": false
-        },
         {
           "departure": "2027-01-02T17:35:00",
           "arrival": "",
@@ -10417,7 +8442,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -10431,7 +8456,7 @@
           "toStop": "КИЇВ: КИЇВ (ЖИТОМИРСЬКА)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -10459,7 +8484,7 @@
           "toStop": "КИЇВ: АС Київ 1",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -10473,7 +8498,7 @@
           "toStop": "КИЇВ: КИЇВ (ЖИТОМИРСЬКА)",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1570 1600 (3685) Ізмаїл - Львів",
           "transfer": false
         },
@@ -10579,24 +8604,24 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA5125084703&point_to=UA5122310300&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:39+00:00",
+      "attemptedAt": "2027-01-01T20:54:24+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA6510100000&point_to=UA5110300000&date_add=3&fn=round_search&lang=ua",
-      "attemptedAt": "2027-01-01T02:49:39+00:00",
+      "attemptedAt": "2027-01-01T20:54:24+00:00",
       "error": "ValueError",
       "trips": [],
       "lastError": "ValueError"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA8000000000&point_to=UA5110300000&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:39+00:00",
+      "checkedAt": "2027-01-01T20:54:25+00:00",
       "trips": [
         {
-          "departure": "2027-01-01T12:00:00",
+          "departure": "2027-01-02T12:00:00",
           "arrival": "",
           "from": "Киев",
           "to": "Белгород-Днестровский",
@@ -10610,35 +8635,7 @@
           "transfer": false
         },
         {
-          "departure": "2027-01-01T12:15:00",
-          "arrival": "",
-          "from": "Киев",
-          "to": "Белгород-Днестровский",
-          "fromStop": "КИЇВ:Станція[ua]",
-          "fromAddress": "Станція метро \"Теремки\", проспект Академіка Глушкова",
-          "toStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Залізничн",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24387 Київ - Білгород-Дністровський (12:00)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T12:00:00",
-          "arrival": "",
-          "from": "Киев",
-          "to": "Белгород-Днестровский",
-          "fromStop": "КИЇВ:Автовокзал[ua]",
-          "fromAddress": "Автовокзал \"Центральний\", проспект Науки, 1/2",
-          "toStop": "БІЛГОРОД-ДНІСТРОВСЬКИЙ:Залізничн",
-          "toAddress": "",
-          "country": "UA",
-          "carrier": "PrusTravel n/a",
-          "service": "24387 Київ - Білгород-Дністровський (12:00)",
-          "transfer": false
-        },
-        {
-          "departure": "2027-01-03T12:15:00",
+          "departure": "2027-01-02T12:15:00",
           "arrival": "",
           "from": "Киев",
           "to": "Белгород-Днестровский",
@@ -10711,7 +8708,7 @@
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA8000000000&point_to=UA5122310100&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:40+00:00",
+      "checkedAt": "2027-01-01T20:54:26+00:00",
       "trips": [
         {
           "departure": "2027-01-03T23:15:00",
@@ -10776,11 +8773,11 @@
       "checkedAt": "2026-12-04T21:31:15+00:00",
       "trips": [],
       "lastError": "ValueError",
-      "attemptedAt": "2027-01-01T02:49:40+00:00"
+      "attemptedAt": "2027-01-01T20:54:26+00:00"
     },
     {
       "url": "https://ticket.bus.com.ua/order/forming_bn?point_from=UA8000000000&point_to=UA5125010100&date_add=3&fn=round_search&lang=ua",
-      "checkedAt": "2027-01-01T02:49:41+00:00",
+      "checkedAt": "2027-01-01T20:54:27+00:00",
       "trips": [
         {
           "departure": "2027-01-02T18:30:00",
@@ -10876,7 +8873,7 @@
           "toStop": "ТАТАРБУНАРИ: АС ТАТАРБУНАРИ",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1571 2145 (3686) Львів - Ізмаїл",
           "transfer": false
         },
@@ -10890,7 +8887,7 @@
           "toStop": "ТАТАРБУНАРИ: АС ТАТАРБУНАРИ",
           "toAddress": "",
           "country": "UA",
-          "carrier": "НOBA УKPAЇHА МЕРСЕДЕС- (49)",
+          "carrier": "НOBA УKPAЇHA МЕРСЕДЕС- (49)",
           "service": "1571 2145 (3686) Львів - Ізмаїл",
           "transfer": false
         },
@@ -10929,11 +8926,11 @@
           "to": "Татарбунары",
           "fromStop": "КИЇВ:Автовокзал[ua]",
           "fromAddress": "Автовокзал \"Центральний\", проспект Науки, 1/2",
-          "toStop": "ТАТАРБУНАРИ:Автовокзал[ua]",
+          "toStop": "ТАТАРБУНАРИ:Автовокзал,[ua]",
           "toAddress": "",
           "country": "UA",
-          "carrier": "Гергі Є.М. ФОП n/a",
-          "service": "15483 Київ - Ізмаїл",
+          "carrier": "LuxBus n/a",
+          "service": "24922 Київ - Ізмаїл",
           "transfer": false
         },
         {
@@ -10943,11 +8940,11 @@
           "to": "Татарбунары",
           "fromStop": "КИЇВ:Автовокзал[ua]",
           "fromAddress": "Автовокзал \"Центральний\", проспект Науки, 1/2",
-          "toStop": "ТАТАРБУНАРИ:Автовокзал,[ua]",
+          "toStop": "ТАТАРБУНАРИ:Автовокзал[ua]",
           "toAddress": "",
           "country": "UA",
-          "carrier": "LuxBus n/a",
-          "service": "24922 Київ - Ізмаїл",
+          "carrier": "Гергі Є.М. ФОП n/a",
+          "service": "15483 Київ - Ізмаїл",
           "transfer": false
         },
         {
